@@ -8,16 +8,56 @@
   geolocation:
     country: IL
     city: Ramat Gan
-- proxy: https://185.191.204.98:443
+- proxy: https://51.17.99.135:55844
   protocol: https
-  ip: 185.191.204.98
-  port: 443
+  ip: 51.17.99.135
+  port: 55844
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
-    city: Unknown
+    city: Tel Aviv
+- proxy: https://51.17.99.135:37101
+  protocol: https
+  ip: 51.17.99.135
+  port: 37101
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.16.4.39:97
+  protocol: https
+  ip: 51.16.4.39
+  port: 97
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.16.4.39:21493
+  protocol: https
+  ip: 51.16.4.39
+  port: 21493
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.17.99.116:37254
+  protocol: https
+  ip: 51.17.99.116
+  port: 37254
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
 - proxy: socks5://80.65.211.149:8888
   protocol: socks5
   ip: 80.65.211.149
@@ -138,26 +178,16 @@
   geolocation:
     country: IL
     city: Jerusalem
-- proxy: http://51.17.99.135:18643
+- proxy: http://147.236.181.86:50009
   protocol: http
-  ip: 51.17.99.135
-  port: 18643
+  ip: 147.236.181.86
+  port: 50009
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
-    city: Tel Aviv
-- proxy: http://51.17.99.116:56998
-  protocol: http
-  ip: 51.17.99.116
-  port: 56998
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
+    city: '''Ezer'
 - proxy: http://77.91.74.77:80
   protocol: http
   ip: 77.91.74.77
@@ -168,3 +198,13 @@
   geolocation:
     country: IL
     city: Unknown
+- proxy: http://51.16.4.39:12480
+  protocol: http
+  ip: 51.16.4.39
+  port: 12480
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv

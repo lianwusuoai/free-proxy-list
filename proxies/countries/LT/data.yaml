@@ -8,16 +8,26 @@
   geolocation:
     country: LT
     city: Unknown
-- proxy: socks4://93.93.61.153:1080
-  protocol: socks4
-  ip: 93.93.61.153
-  port: 1080
-  https: false
+- proxy: https://185.82.92.225:9443
+  protocol: https
+  ip: 185.82.92.225
+  port: 9443
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: LT
     city: Vilnius
+- proxy: http://88.222.65.45:3128
+  protocol: http
+  ip: 88.222.65.45
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LT
+    city: Kaunas
 - proxy: socks5://185.193.25.181:9050
   protocol: socks5
   ip: 185.193.25.181
@@ -118,16 +128,16 @@
   geolocation:
     country: LT
     city: Unknown
-- proxy: http://81.7.112.174:4145
+- proxy: http://78.63.115.20:8899
   protocol: http
-  ip: 81.7.112.174
-  port: 4145
+  ip: 78.63.115.20
+  port: 8899
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: LT
-    city: Elektrėnai
+    city: Vilnius
 - proxy: http://93.93.61.153:1080
   protocol: http
   ip: 93.93.61.153
@@ -138,13 +148,13 @@
   geolocation:
     country: LT
     city: Vilnius
-- proxy: http://88.222.65.45:3128
+- proxy: http://88.119.139.237:53281
   protocol: http
-  ip: 88.222.65.45
-  port: 3128
+  ip: 88.119.139.237
+  port: 53281
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: LT
-    city: Kaunas
+    city: Klaipėda
