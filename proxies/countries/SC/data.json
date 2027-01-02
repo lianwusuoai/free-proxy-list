@@ -1,7 +1,7 @@
 [
   {
-    "proxy": "socks4://154.222.24.111:1080",
-    "protocol": "socks4",
+    "proxy": "socks5://154.222.24.111:1080",
+    "protocol": "socks5",
     "ip": "154.222.24.111",
     "port": 1080,
     "https": false,
@@ -13,10 +13,10 @@
     }
   },
   {
-    "proxy": "socks5://154.222.24.111:1080",
-    "protocol": "socks5",
+    "proxy": "socks4://154.222.24.111:1082",
+    "protocol": "socks4",
     "ip": "154.222.24.111",
-    "port": 1080,
+    "port": 1082,
     "https": false,
     "anonymity": "transparent",
     "score": 1,

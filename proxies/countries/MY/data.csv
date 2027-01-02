@@ -1,13 +1,23 @@
 socks4://60.54.19.44:1080,MY,Kuala Lumpur
+socks4://60.54.19.46:1080,MY,Kuala Lumpur
 socks4://45.117.228.97:4145,MY,Unknown
 socks4://103.58.16.106:4145,MY,Unknown
 socks4://1.32.57.85:5678,MY,Ipoh
+socks4://175.144.198.226:31694,MY,Kangar
 socks4://210.195.237.210:4153,MY,Seri Kembangan
 socks4://210.195.213.172:4153,MY,Unknown
-https://43.216.197.62:21910,MY,Kuala Lumpur
-https://43.216.197.62:173,MY,Kuala Lumpur
+https://58.26.247.226:443,MY,Kota Kinabalu
+https://43.216.197.62:39617,MY,Kuala Lumpur
+https://43.216.197.62:2834,MY,Kuala Lumpur
 http://175.138.231.145:80,MY,Cheras
 http://219.93.101.63:80,MY,Kota Kinabalu
+http://47.250.155.254:8080,MY,Kuala Lumpur
+http://47.250.155.254:8443,MY,Kuala Lumpur
+http://219.93.101.60:80,MY,Kota Kinabalu
+http://175.138.75.83:8080,MY,Petaling Jaya
+http://219.93.101.62:80,MY,Kota Kinabalu
+http://47.250.51.110:5007,MY,Kuala Lumpur
+http://113.23.202.21:9898,MY,Semenyih
 socks5://47.250.11.111:8080,MY,Kuala Lumpur
 socks5://47.250.11.111:11,MY,Kuala Lumpur
 socks5://47.250.159.65:800,MY,Kuala Lumpur
@@ -15,14 +25,11 @@ socks5://47.250.159.65:8081,MY,Kuala Lumpur
 socks5://47.250.159.65:64,MY,Kuala Lumpur
 socks5://47.250.11.111:3128,MY,Kuala Lumpur
 socks5://47.250.155.254:10004,MY,Kuala Lumpur
-socks5://47.250.155.254:8004,MY,Kuala Lumpur
-socks5://47.250.155.254:19,MY,Kuala Lumpur
 socks5://47.250.177.202:9091,MY,Kuala Lumpur
 socks5://47.250.177.202:20000,MY,Kuala Lumpur
 socks5://47.250.177.202:20001,MY,Kuala Lumpur
 socks5://47.250.51.110:8081,MY,Kuala Lumpur
 socks5://47.250.51.110:8008,MY,Kuala Lumpur
-socks5://47.250.51.110:9091,MY,Kuala Lumpur
 socks5://47.254.213.60:1081,MY,Kuala Lumpur
 socks5://118.100.137.145:1080,MY,Malacca
 socks5://180.75.161.140:1060,MY,Ipoh
@@ -31,15 +38,13 @@ socks5://103.230.142.150:1080,MY,Johor Bahru
 socks5://60.51.41.211:1080,MY,Marabu
 socks5://115.135.214.113:1083,MY,Kuala Lumpur
 http://113.23.230.90:8080,MY,Sungai Petani
+http://58.84.16.214:1231,MY,Unknown
+http://175.137.18.99:8081,MY,Sungai Buloh
+http://45.195.249.150:8080,MY,Kuala Lumpur
 http://1.32.48.93:8081,MY,Johor Bahru
 http://175.142.220.61:8080,MY,Subang Jaya
-http://45.195.249.150:8080,MY,Kuala Lumpur
-http://113.23.202.21:9898,MY,Semenyih
 http://180.74.105.95:8080,MY,Unknown
+http://43.216.197.62:53359,MY,Kuala Lumpur
 http://45.151.69.56:3128,MY,Kuala Lumpur
-http://43.216.197.62:31037,MY,Kuala Lumpur
-http://58.84.16.214:1231,MY,Unknown
-http://219.93.101.62:80,MY,Kota Kinabalu
-http://47.254.198.237:3128,MY,Kuala Lumpur
 http://115.133.22.97:6666,MY,Petaling Jaya
-http://219.93.101.60:80,MY,Kota Kinabalu
+http://47.254.198.237:3128,MY,Kuala Lumpur

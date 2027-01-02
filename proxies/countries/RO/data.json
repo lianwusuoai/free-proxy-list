@@ -1,18 +1,5 @@
 [
   {
-    "proxy": "socks5://31.14.20.246:1080",
-    "protocol": "socks5",
-    "ip": "31.14.20.246",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RO",
-      "city": "Ramnicu Sarat"
-    }
-  },
-  {
     "proxy": "socks5://46.97.201.138:1080",
     "protocol": "socks5",
     "ip": "46.97.201.138",
@@ -39,32 +26,6 @@
     }
   },
   {
-    "proxy": "socks5://46.97.43.162:1080",
-    "protocol": "socks5",
-    "ip": "46.97.43.162",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RO",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://89.121.205.186:1080",
-    "protocol": "socks5",
-    "ip": "89.121.205.186",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RO",
-      "city": "Focşani"
-    }
-  },
-  {
     "proxy": "socks5://86.124.29.248:1080",
     "protocol": "socks5",
     "ip": "86.124.29.248",
@@ -75,6 +36,19 @@
     "geolocation": {
       "country": "RO",
       "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "socks5://82.79.29.207:1080",
+    "protocol": "socks5",
+    "ip": "82.79.29.207",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Satu Mare"
     }
   },
   {
@@ -156,6 +130,32 @@
     }
   },
   {
+    "proxy": "https://193.176.84.34:9002",
+    "protocol": "https",
+    "ip": "193.176.84.34",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.20:9002",
+    "protocol": "https",
+    "ip": "193.176.84.20",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
     "proxy": "https://193.176.84.33:9002",
     "protocol": "https",
     "ip": "193.176.84.33",
@@ -169,9 +169,87 @@
     }
   },
   {
+    "proxy": "https://193.176.84.29:9002",
+    "protocol": "https",
+    "ip": "193.176.84.29",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.38:9002",
+    "protocol": "https",
+    "ip": "193.176.84.38",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
     "proxy": "https://193.176.84.16:9002",
     "protocol": "https",
     "ip": "193.176.84.16",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.23:9002",
+    "protocol": "https",
+    "ip": "193.176.84.23",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.26:9002",
+    "protocol": "https",
+    "ip": "193.176.84.26",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.19:9002",
+    "protocol": "https",
+    "ip": "193.176.84.19",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.17:9002",
+    "protocol": "https",
+    "ip": "193.176.84.17",
     "port": 9002,
     "https": true,
     "anonymity": "transparent",
@@ -208,9 +286,87 @@
     }
   },
   {
+    "proxy": "https://193.176.84.40:9002",
+    "protocol": "https",
+    "ip": "193.176.84.40",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.30:9002",
+    "protocol": "https",
+    "ip": "193.176.84.30",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.32:9002",
+    "protocol": "https",
+    "ip": "193.176.84.32",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
     "proxy": "https://193.176.84.21:9002",
     "protocol": "https",
     "ip": "193.176.84.21",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.35:9002",
+    "protocol": "https",
+    "ip": "193.176.84.35",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.22:9002",
+    "protocol": "https",
+    "ip": "193.176.84.22",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.25:9002",
+    "protocol": "https",
+    "ip": "193.176.84.25",
     "port": 9002,
     "https": true,
     "anonymity": "transparent",
@@ -273,6 +429,32 @@
     }
   },
   {
+    "proxy": "https://193.176.84.3:9002",
+    "protocol": "https",
+    "ip": "193.176.84.3",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.14:9002",
+    "protocol": "https",
+    "ip": "193.176.84.14",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
     "proxy": "https://193.176.84.5:9002",
     "protocol": "https",
     "ip": "193.176.84.5",
@@ -286,9 +468,61 @@
     }
   },
   {
+    "proxy": "https://193.176.84.9:9002",
+    "protocol": "https",
+    "ip": "193.176.84.9",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.7:9002",
+    "protocol": "https",
+    "ip": "193.176.84.7",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
     "proxy": "https://193.176.84.13:9002",
     "protocol": "https",
     "ip": "193.176.84.13",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.10:9002",
+    "protocol": "https",
+    "ip": "193.176.84.10",
+    "port": 9002,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "https://193.176.84.6:9002",
+    "protocol": "https",
+    "ip": "193.176.84.6",
     "port": 9002,
     "https": true,
     "anonymity": "transparent",
@@ -525,7 +759,7 @@
     "ip": "185.128.240.2",
     "port": 3128,
     "https": false,
-    "anonymity": "elite",
+    "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RO",
@@ -598,16 +832,55 @@
     }
   },
   {
-    "proxy": "http://89.33.93.134:20000",
+    "proxy": "http://92.80.18.186:8080",
     "protocol": "http",
-    "ip": "89.33.93.134",
-    "port": 20000,
+    "ip": "92.80.18.186",
+    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RO",
-      "city": "Năvodari"
+      "city": "Ostratu"
+    }
+  },
+  {
+    "proxy": "socks5://31.14.20.246:1080",
+    "protocol": "socks5",
+    "ip": "31.14.20.246",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Ramnicu Sarat"
+    }
+  },
+  {
+    "proxy": "socks5://46.97.43.162:1080",
+    "protocol": "socks5",
+    "ip": "46.97.43.162",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://89.121.205.186:1080",
+    "protocol": "socks5",
+    "ip": "89.121.205.186",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Focşani"
     }
   },
   {
@@ -1079,10 +1352,36 @@
     }
   },
   {
-    "proxy": "http://91.132.224.113:6789",
+    "proxy": "http://92.86.207.198:8080",
     "protocol": "http",
-    "ip": "91.132.224.113",
-    "port": 6789,
+    "ip": "92.86.207.198",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Giroc"
+    }
+  },
+  {
+    "proxy": "http://89.33.93.134:30000",
+    "protocol": "http",
+    "ip": "89.33.93.134",
+    "port": 30000,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Năvodari"
+    }
+  },
+  {
+    "proxy": "http://46.97.43.162:1080",
+    "protocol": "http",
+    "ip": "46.97.43.162",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -1092,23 +1391,10 @@
     }
   },
   {
-    "proxy": "http://92.80.18.186:8080",
-    "protocol": "http",
-    "ip": "92.80.18.186",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RO",
-      "city": "Ostratu"
-    }
-  },
-  {
-    "proxy": "http://5.15.78.247:8080",
+    "proxy": "http://5.15.78.247:1080",
     "protocol": "http",
     "ip": "5.15.78.247",
-    "port": 8080,
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -1118,62 +1404,23 @@
     }
   },
   {
-    "proxy": "http://89.40.77.249:8787",
+    "proxy": "http://46.214.152.30:1080",
     "protocol": "http",
-    "ip": "89.40.77.249",
-    "port": 8787,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RO",
-      "city": "Făget"
-    }
-  },
-  {
-    "proxy": "http://86.125.19.21:8080",
-    "protocol": "http",
-    "ip": "86.125.19.21",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RO",
-      "city": "Craiova"
-    }
-  },
-  {
-    "proxy": "http://31.14.20.246:1080",
-    "protocol": "http",
-    "ip": "31.14.20.246",
+    "ip": "46.214.152.30",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RO",
-      "city": "Ramnicu Sarat"
+      "city": "Radauti"
     }
   },
   {
-    "proxy": "http://188.211.30.65:8787",
+    "proxy": "http://85.120.255.185:8899",
     "protocol": "http",
-    "ip": "188.211.30.65",
-    "port": 8787,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RO",
-      "city": "Românești"
-    }
-  },
-  {
-    "proxy": "http://93.115.174.1:1080",
-    "protocol": "http",
-    "ip": "93.115.174.1",
-    "port": 1080,
+    "ip": "85.120.255.185",
+    "port": 8899,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -1183,16 +1430,42 @@
     }
   },
   {
-    "proxy": "http://109.100.133.66:1080",
+    "proxy": "http://5.14.169.108:8118",
     "protocol": "http",
-    "ip": "109.100.133.66",
-    "port": 1080,
+    "ip": "5.14.169.108",
+    "port": 8118,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RO",
-      "city": "Timișoara"
+      "city": "Constanța"
+    }
+  },
+  {
+    "proxy": "http://193.187.148.198:8118",
+    "protocol": "http",
+    "ip": "193.187.148.198",
+    "port": 8118,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Bucharest"
+    }
+  },
+  {
+    "proxy": "http://185.128.240.2:3129",
+    "protocol": "http",
+    "ip": "185.128.240.2",
+    "port": 3129,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RO",
+      "city": "Cerneți"
     }
   }
 ]

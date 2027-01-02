@@ -26,35 +26,9 @@
     }
   },
   {
-    "proxy": "socks4://190.54.100.74:5678",
+    "proxy": "socks4://190.93.226.244:1080",
     "protocol": "socks4",
-    "ip": "190.54.100.74",
-    "port": 5678,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "socks4://152.231.81.19:1080",
-    "protocol": "socks4",
-    "ip": "152.231.81.19",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "socks4://152.231.81.18:1080",
-    "protocol": "socks4",
-    "ip": "152.231.81.18",
+    "ip": "190.93.226.244",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -78,10 +52,322 @@
     }
   },
   {
-    "proxy": "http://200.111.104.59:3129",
+    "proxy": "https://146.83.216.227:443",
+    "protocol": "https",
+    "ip": "146.83.216.227",
+    "port": 443,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://190.93.227.231:1080",
+    "protocol": "socks4",
+    "ip": "190.93.227.231",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://179.1.182.25:999",
     "protocol": "http",
-    "ip": "200.111.104.59",
-    "port": 3129,
+    "ip": "179.1.182.25",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.225.207.248:999",
+    "protocol": "http",
+    "ip": "45.225.207.248",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Las Cabras"
+    }
+  },
+  {
+    "proxy": "socks4://190.54.100.74:5678",
+    "protocol": "socks4",
+    "ip": "190.54.100.74",
+    "port": 5678,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.103:999",
+    "protocol": "http",
+    "ip": "38.7.195.103",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.102:999",
+    "protocol": "http",
+    "ip": "38.7.195.102",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "socks4://200.114.67.27:1080",
+    "protocol": "socks4",
+    "ip": "200.114.67.27",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Salamanca"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.112:999",
+    "protocol": "http",
+    "ip": "38.7.195.112",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.206.186:999",
+    "protocol": "http",
+    "ip": "38.7.206.186",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.232.211.130:999",
+    "protocol": "http",
+    "ip": "45.232.211.130",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.180.26.1:999",
+    "protocol": "http",
+    "ip": "45.180.26.1",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://38.7.206.193:999",
+    "protocol": "http",
+    "ip": "38.7.206.193",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.225.207.163:999",
+    "protocol": "http",
+    "ip": "45.225.207.163",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Las Cabras"
+    }
+  },
+  {
+    "proxy": "http://179.1.182.26:999",
+    "protocol": "http",
+    "ip": "179.1.182.26",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.108:999",
+    "protocol": "http",
+    "ip": "38.7.195.108",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.230.38.193:999",
+    "protocol": "http",
+    "ip": "45.230.38.193",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Maria Pinto"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.84:999",
+    "protocol": "http",
+    "ip": "38.7.195.84",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://204.199.139.75:999",
+    "protocol": "http",
+    "ip": "204.199.139.75",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Maria Elena"
+    }
+  },
+  {
+    "proxy": "http://45.225.207.164:999",
+    "protocol": "http",
+    "ip": "45.225.207.164",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Las Cabras"
+    }
+  },
+  {
+    "proxy": "http://200.126.94.179:999",
+    "protocol": "http",
+    "ip": "200.126.94.179",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Quirihue"
+    }
+  },
+  {
+    "proxy": "http://45.186.151.186:999",
+    "protocol": "http",
+    "ip": "45.186.151.186",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.225.207.165:999",
+    "protocol": "http",
+    "ip": "45.225.207.165",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Las Cabras"
+    }
+  },
+  {
+    "proxy": "http://190.93.229.49:18080",
+    "protocol": "http",
+    "ip": "190.93.229.49",
+    "port": 18080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://190.93.229.1:18080",
+    "protocol": "http",
+    "ip": "190.93.229.1",
+    "port": 18080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -114,227 +400,6 @@
     "geolocation": {
       "country": "CL",
       "city": "Los Vilos"
-    }
-  },
-  {
-    "proxy": "http://45.225.207.165:999",
-    "protocol": "http",
-    "ip": "45.225.207.165",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Las Cabras"
-    }
-  },
-  {
-    "proxy": "http://179.1.182.25:999",
-    "protocol": "http",
-    "ip": "179.1.182.25",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://201.186.41.170:999",
-    "protocol": "http",
-    "ip": "201.186.41.170",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Ancud"
-    }
-  },
-  {
-    "proxy": "socks4://200.114.67.27:1080",
-    "protocol": "socks4",
-    "ip": "200.114.67.27",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Salamanca"
-    }
-  },
-  {
-    "proxy": "http://179.61.110.253:999",
-    "protocol": "http",
-    "ip": "179.61.110.253",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Molina"
-    }
-  },
-  {
-    "proxy": "http://186.67.94.10:999",
-    "protocol": "http",
-    "ip": "186.67.94.10",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Villa Alemana"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.88:999",
-    "protocol": "http",
-    "ip": "38.7.195.88",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://164.77.99.83:808",
-    "protocol": "http",
-    "ip": "164.77.99.83",
-    "port": 808,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://200.126.94.179:999",
-    "protocol": "http",
-    "ip": "200.126.94.179",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Quirihue"
-    }
-  },
-  {
-    "proxy": "http://45.232.211.130:999",
-    "protocol": "http",
-    "ip": "45.232.211.130",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://190.54.100.74:8080",
-    "protocol": "http",
-    "ip": "190.54.100.74",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://207.248.0.193:999",
-    "protocol": "http",
-    "ip": "207.248.0.193",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Requinoa"
-    }
-  },
-  {
-    "proxy": "http://190.121.4.157:999",
-    "protocol": "http",
-    "ip": "190.121.4.157",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Valdivia"
-    }
-  },
-  {
-    "proxy": "http://45.225.207.163:999",
-    "protocol": "http",
-    "ip": "45.225.207.163",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Las Cabras"
-    }
-  },
-  {
-    "proxy": "http://45.230.38.193:999",
-    "protocol": "http",
-    "ip": "45.230.38.193",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Maria Pinto"
-    }
-  },
-  {
-    "proxy": "http://179.1.182.28:999",
-    "protocol": "http",
-    "ip": "179.1.182.28",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.108:999",
-    "protocol": "http",
-    "ip": "38.7.195.108",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
     }
   },
   {
@@ -403,227 +468,6 @@
     }
   },
   {
-    "proxy": "http://45.225.207.248:999",
-    "protocol": "http",
-    "ip": "45.225.207.248",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Las Cabras"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.84:999",
-    "protocol": "http",
-    "ip": "38.7.195.84",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.112:999",
-    "protocol": "http",
-    "ip": "38.7.195.112",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://165.1.125.46:3128",
-    "protocol": "http",
-    "ip": "165.1.125.46",
-    "port": 3128,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Curauma"
-    }
-  },
-  {
-    "proxy": "http://179.57.172.172:999",
-    "protocol": "http",
-    "ip": "179.57.172.172",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Curicó"
-    }
-  },
-  {
-    "proxy": "http://45.4.2.24:999",
-    "protocol": "http",
-    "ip": "45.4.2.24",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://45.225.205.240:999",
-    "protocol": "http",
-    "ip": "45.225.205.240",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.82:999",
-    "protocol": "http",
-    "ip": "38.7.195.82",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://45.160.14.33:999",
-    "protocol": "http",
-    "ip": "45.160.14.33",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://204.199.139.75:999",
-    "protocol": "http",
-    "ip": "204.199.139.75",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Maria Elena"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.136:999",
-    "protocol": "http",
-    "ip": "38.7.195.136",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://190.102.233.100:999",
-    "protocol": "http",
-    "ip": "190.102.233.100",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://179.1.182.22:999",
-    "protocol": "http",
-    "ip": "179.1.182.22",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://45.181.122.193:999",
-    "protocol": "http",
-    "ip": "45.181.122.193",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://132.255.239.65:999",
-    "protocol": "http",
-    "ip": "132.255.239.65",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://45.180.26.1:999",
-    "protocol": "http",
-    "ip": "45.180.26.1",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://190.102.247.122:999",
-    "protocol": "http",
-    "ip": "190.102.247.122",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Laja"
-    }
-  },
-  {
     "proxy": "http://200.112.238.109:999",
     "protocol": "http",
     "ip": "200.112.238.109",
@@ -637,16 +481,16 @@
     }
   },
   {
-    "proxy": "http://132.255.239.34:999",
+    "proxy": "http://45.162.132.7:999",
     "protocol": "http",
-    "ip": "132.255.239.34",
+    "ip": "45.162.132.7",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CL",
-      "city": "Unknown"
+      "city": "Puente Alto"
     }
   },
   {
@@ -663,113 +507,9 @@
     }
   },
   {
-    "proxy": "http://45.225.207.164:999",
+    "proxy": "http://152.230.229.69:999",
     "protocol": "http",
-    "ip": "45.225.207.164",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Las Cabras"
-    }
-  },
-  {
-    "proxy": "http://45.166.73.129:999",
-    "protocol": "http",
-    "ip": "45.166.73.129",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://45.186.151.186:999",
-    "protocol": "http",
-    "ip": "45.186.151.186",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://200.54.148.220:999",
-    "protocol": "http",
-    "ip": "200.54.148.220",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://204.199.139.76:999",
-    "protocol": "http",
-    "ip": "204.199.139.76",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Maria Elena"
-    }
-  },
-  {
-    "proxy": "http://190.110.96.250:999",
-    "protocol": "http",
-    "ip": "190.110.96.250",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Vilcun"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.110:999",
-    "protocol": "http",
-    "ip": "38.7.195.110",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.41:999",
-    "protocol": "http",
-    "ip": "38.7.195.41",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://38.7.195.86:999",
-    "protocol": "http",
-    "ip": "38.7.195.86",
+    "ip": "152.230.229.69",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
@@ -793,16 +533,16 @@
     }
   },
   {
-    "proxy": "http://190.211.249.227:999",
+    "proxy": "http://45.225.205.240:999",
     "protocol": "http",
-    "ip": "190.211.249.227",
+    "ip": "45.225.205.240",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CL",
-      "city": "Osorno"
+      "city": "Santiago"
     }
   },
   {
@@ -819,35 +559,22 @@
     }
   },
   {
-    "proxy": "http://146.83.118.9:80",
+    "proxy": "http://45.225.207.171:999",
     "protocol": "http",
-    "ip": "146.83.118.9",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Antofagasta"
-    }
-  },
-  {
-    "proxy": "http://45.162.132.1:999",
-    "protocol": "http",
-    "ip": "45.162.132.1",
+    "ip": "45.225.207.171",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CL",
-      "city": "Puente Alto"
+      "city": "Las Cabras"
     }
   },
   {
-    "proxy": "http://45.181.122.74:999",
+    "proxy": "http://179.1.182.28:999",
     "protocol": "http",
-    "ip": "45.181.122.74",
+    "ip": "179.1.182.28",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
@@ -858,9 +585,269 @@
     }
   },
   {
+    "proxy": "http://45.160.74.1:999",
+    "protocol": "http",
+    "ip": "45.160.74.1",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.89:999",
+    "protocol": "http",
+    "ip": "38.7.195.89",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.207.162:3128",
+    "protocol": "http",
+    "ip": "38.7.207.162",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://179.57.172.172:999",
+    "protocol": "http",
+    "ip": "179.57.172.172",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Curicó"
+    }
+  },
+  {
+    "proxy": "http://45.166.73.129:999",
+    "protocol": "http",
+    "ip": "45.166.73.129",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://45.160.14.33:999",
+    "protocol": "http",
+    "ip": "45.160.14.33",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://190.102.233.100:999",
+    "protocol": "http",
+    "ip": "190.102.233.100",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://201.186.41.170:999",
+    "protocol": "http",
+    "ip": "201.186.41.170",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Ancud"
+    }
+  },
+  {
+    "proxy": "http://179.1.182.27:999",
+    "protocol": "http",
+    "ip": "179.1.182.27",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.225.207.162:999",
+    "protocol": "http",
+    "ip": "45.225.207.162",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Las Cabras"
+    }
+  },
+  {
+    "proxy": "http://179.61.98.35:999",
+    "protocol": "http",
+    "ip": "179.61.98.35",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Molina"
+    }
+  },
+  {
+    "proxy": "http://45.161.191.17:999",
+    "protocol": "http",
+    "ip": "45.161.191.17",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Pudahuel"
+    }
+  },
+  {
     "proxy": "http://186.148.31.28:999",
     "protocol": "http",
     "ip": "186.148.31.28",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.40:999",
+    "protocol": "http",
+    "ip": "38.7.195.40",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.110:999",
+    "protocol": "http",
+    "ip": "38.7.195.110",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://190.211.250.130:999",
+    "protocol": "http",
+    "ip": "190.211.250.130",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Osorno"
+    }
+  },
+  {
+    "proxy": "http://190.110.96.250:999",
+    "protocol": "http",
+    "ip": "190.110.96.250",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Vilcun"
+    }
+  },
+  {
+    "proxy": "http://190.54.100.74:8080",
+    "protocol": "http",
+    "ip": "190.54.100.74",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://152.231.81.19:1080",
+    "protocol": "http",
+    "ip": "152.231.81.19",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://152.230.215.123:80",
+    "protocol": "http",
+    "ip": "152.230.215.123",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://45.181.122.74:999",
+    "protocol": "http",
+    "ip": "45.181.122.74",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
@@ -884,58 +871,6 @@
     }
   },
   {
-    "proxy": "http://45.225.185.63:999",
-    "protocol": "http",
-    "ip": "45.225.185.63",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Melipilla"
-    }
-  },
-  {
-    "proxy": "http://200.114.67.27:1080",
-    "protocol": "http",
-    "ip": "200.114.67.27",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Salamanca"
-    }
-  },
-  {
-    "proxy": "http://200.114.67.26:1080",
-    "protocol": "http",
-    "ip": "200.114.67.26",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Salamanca"
-    }
-  },
-  {
-    "proxy": "http://152.230.229.69:999",
-    "protocol": "http",
-    "ip": "152.230.229.69",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
     "proxy": "http://45.162.135.201:999",
     "protocol": "http",
     "ip": "45.162.135.201",
@@ -949,22 +884,22 @@
     }
   },
   {
-    "proxy": "http://152.231.81.19:1080",
+    "proxy": "http://190.211.250.13:999",
     "protocol": "http",
-    "ip": "152.231.81.19",
-    "port": 1080,
+    "ip": "190.211.250.13",
+    "port": 999,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CL",
-      "city": "Santiago"
+      "city": "Osorno"
     }
   },
   {
-    "proxy": "http://179.61.101.9:999",
+    "proxy": "http://179.61.110.253:999",
     "protocol": "http",
-    "ip": "179.61.101.9",
+    "ip": "179.61.110.253",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
@@ -972,6 +907,19 @@
     "geolocation": {
       "country": "CL",
       "city": "Molina"
+    }
+  },
+  {
+    "proxy": "http://45.225.185.63:999",
+    "protocol": "http",
+    "ip": "45.225.185.63",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Melipilla"
     }
   },
   {
@@ -988,29 +936,16 @@
     }
   },
   {
-    "proxy": "http://38.7.206.186:999",
+    "proxy": "http://200.114.67.27:1080",
     "protocol": "http",
-    "ip": "38.7.206.186",
-    "port": 999,
+    "ip": "200.114.67.27",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://38.7.206.193:999",
-    "protocol": "http",
-    "ip": "38.7.206.193",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
+      "city": "Salamanca"
     }
   },
   {
@@ -1024,45 +959,6 @@
     "geolocation": {
       "country": "CL",
       "city": "Renca"
-    }
-  },
-  {
-    "proxy": "http://152.230.215.123:80",
-    "protocol": "http",
-    "ip": "152.230.215.123",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://190.93.227.137:1080",
-    "protocol": "http",
-    "ip": "190.93.227.137",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://45.225.204.13:999",
-    "protocol": "http",
-    "ip": "45.225.204.13",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Las Cabras"
     }
   },
   {
@@ -1092,9 +988,113 @@
     }
   },
   {
-    "proxy": "http://190.211.250.130:999",
+    "proxy": "http://190.13.147.241:5678",
     "protocol": "http",
-    "ip": "190.211.250.130",
+    "ip": "190.13.147.241",
+    "port": 5678,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "San Pedro de la Paz"
+    }
+  },
+  {
+    "proxy": "http://152.231.81.18:1080",
+    "protocol": "http",
+    "ip": "152.231.81.18",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://200.114.67.26:1080",
+    "protocol": "http",
+    "ip": "200.114.67.26",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Salamanca"
+    }
+  },
+  {
+    "proxy": "http://190.121.4.157:999",
+    "protocol": "http",
+    "ip": "190.121.4.157",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Valdivia"
+    }
+  },
+  {
+    "proxy": "http://146.83.118.9:80",
+    "protocol": "http",
+    "ip": "146.83.118.9",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Antofagasta"
+    }
+  },
+  {
+    "proxy": "http://181.74.82.91:999",
+    "protocol": "http",
+    "ip": "181.74.82.91",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Limache"
+    }
+  },
+  {
+    "proxy": "http://179.1.182.22:999",
+    "protocol": "http",
+    "ip": "179.1.182.22",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://38.7.195.87:999",
+    "protocol": "http",
+    "ip": "38.7.195.87",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CL",
+      "city": "Santiago"
+    }
+  },
+  {
+    "proxy": "http://190.211.250.135:999",
+    "protocol": "http",
+    "ip": "190.211.250.135",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
@@ -1105,87 +1105,9 @@
     }
   },
   {
-    "proxy": "http://38.7.195.102:999",
+    "proxy": "http://45.225.204.10:999",
     "protocol": "http",
-    "ip": "38.7.195.102",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://167.249.29.218:999",
-    "protocol": "http",
-    "ip": "167.249.29.218",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://200.111.104.59:3128",
-    "protocol": "http",
-    "ip": "200.111.104.59",
-    "port": 3128,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://179.61.98.35:999",
-    "protocol": "http",
-    "ip": "179.61.98.35",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Molina"
-    }
-  },
-  {
-    "proxy": "http://190.93.229.49:18080",
-    "protocol": "http",
-    "ip": "190.93.229.49",
-    "port": 18080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Santiago"
-    }
-  },
-  {
-    "proxy": "http://190.211.249.224:999",
-    "protocol": "http",
-    "ip": "190.211.249.224",
-    "port": 999,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CL",
-      "city": "Osorno"
-    }
-  },
-  {
-    "proxy": "http://45.225.204.8:999",
-    "protocol": "http",
-    "ip": "45.225.204.8",
+    "ip": "45.225.204.10",
     "port": 999,
     "https": false,
     "anonymity": "transparent",
@@ -1196,9 +1118,9 @@
     }
   },
   {
-    "proxy": "http://45.225.207.171:999",
+    "proxy": "http://45.225.204.8:999",
     "protocol": "http",
-    "ip": "45.225.207.171",
+    "ip": "45.225.204.8",
     "port": 999,
     "https": false,
     "anonymity": "transparent",

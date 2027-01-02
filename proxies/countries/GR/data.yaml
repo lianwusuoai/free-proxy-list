@@ -58,26 +58,6 @@
   geolocation:
     country: GR
     city: Unknown
-- proxy: http://188.4.151.116:8080
-  protocol: http
-  ip: 188.4.151.116
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GR
-    city: Athens
-- proxy: http://2.87.157.90:8080
-  protocol: http
-  ip: 2.87.157.90
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GR
-    city: Corinth
 - proxy: http://46.198.239.92:8080
   protocol: http
   ip: 46.198.239.92
@@ -91,6 +71,16 @@
 - proxy: http://2.84.143.207:8080
   protocol: http
   ip: 2.84.143.207
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GR
+    city: Athens
+- proxy: http://188.4.151.116:8080
+  protocol: http
+  ip: 188.4.151.116
   port: 8080
   https: false
   anonymity: transparent

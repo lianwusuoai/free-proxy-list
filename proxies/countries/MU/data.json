@@ -1,18 +1,5 @@
 [
   {
-    "proxy": "http://45.207.225.152:3128",
-    "protocol": "http",
-    "ip": "45.207.225.152",
-    "port": 3128,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "MU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://45.195.129.91:1080",
     "protocol": "socks5",
     "ip": "45.195.129.91",
@@ -36,6 +23,19 @@
     "geolocation": {
       "country": "MU",
       "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://102.113.55.101:3128",
+    "protocol": "http",
+    "ip": "102.113.55.101",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "MU",
+      "city": "Vacoas"
     }
   }
 ]
