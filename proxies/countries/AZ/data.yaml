@@ -8,16 +8,6 @@
   geolocation:
     country: AZ
     city: Baku
-- proxy: socks5://185.220.183.102:1080
-  protocol: socks5
-  ip: 185.220.183.102
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AZ
-    city: Unknown
 - proxy: http://94.20.247.34:8080
   protocol: http
   ip: 94.20.247.34
@@ -28,6 +18,16 @@
   geolocation:
     country: AZ
     city: Baku
+- proxy: socks5://185.220.183.102:1080
+  protocol: socks5
+  ip: 185.220.183.102
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AZ
+    city: Unknown
 - proxy: socks5://46.32.164.142:1080
   protocol: socks5
   ip: 46.32.164.142

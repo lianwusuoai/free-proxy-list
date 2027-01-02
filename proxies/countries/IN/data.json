@@ -13,61 +13,9 @@
     }
   },
   {
-    "proxy": "socks5://163.53.204.178:9813",
-    "protocol": "socks5",
-    "ip": "163.53.204.178",
-    "port": 9813,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://103.176.187.228:9090",
-    "protocol": "socks5",
-    "ip": "103.176.187.228",
-    "port": 9090,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pune"
-    }
-  },
-  {
     "proxy": "socks5://47.247.131.58:1080",
     "protocol": "socks5",
     "ip": "47.247.131.58",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://14.195.147.225:1080",
-    "protocol": "socks5",
-    "ip": "14.195.147.225",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://14.195.126.126:1080",
-    "protocol": "socks5",
-    "ip": "14.195.126.126",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -94,19 +42,6 @@
     "proxy": "socks5://47.247.131.66:1080",
     "protocol": "socks5",
     "ip": "47.247.131.66",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://47.247.131.98:1080",
-    "protocol": "socks5",
-    "ip": "47.247.131.98",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -195,19 +130,6 @@
     }
   },
   {
-    "proxy": "socks5://47.247.130.230:1080",
-    "protocol": "socks5",
-    "ip": "47.247.130.230",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://47.247.130.182:1080",
     "protocol": "socks5",
     "ip": "47.247.130.182",
@@ -250,45 +172,6 @@
     "proxy": "socks5://47.247.130.170:1080",
     "protocol": "socks5",
     "ip": "47.247.130.170",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://47.247.130.154:1080",
-    "protocol": "socks5",
-    "ip": "47.247.130.154",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://47.247.130.122:1080",
-    "protocol": "socks5",
-    "ip": "47.247.130.122",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://47.247.130.90:1080",
-    "protocol": "socks5",
-    "ip": "47.247.130.90",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -429,35 +312,9 @@
     }
   },
   {
-    "proxy": "socks5://47.247.129.218:1080",
+    "proxy": "socks5://47.247.129.194:1080",
     "protocol": "socks5",
-    "ip": "47.247.129.218",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://47.247.129.198:1080",
-    "protocol": "socks5",
-    "ip": "47.247.129.198",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://47.247.129.182:1080",
-    "protocol": "socks5",
-    "ip": "47.247.129.182",
+    "ip": "47.247.129.194",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -481,9 +338,9 @@
     }
   },
   {
-    "proxy": "socks5://47.247.129.142:1080",
+    "proxy": "socks5://47.247.129.162:1080",
     "protocol": "socks5",
-    "ip": "47.247.129.142",
+    "ip": "47.247.129.162",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -494,9 +351,9 @@
     }
   },
   {
-    "proxy": "socks5://103.180.255.130:1080",
+    "proxy": "socks5://47.247.129.142:1080",
     "protocol": "socks5",
-    "ip": "103.180.255.130",
+    "ip": "47.247.129.142",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -611,42 +468,16 @@
     }
   },
   {
-    "proxy": "socks5://47.247.131.42:1080",
+    "proxy": "socks5://117.201.242.124:1080",
     "protocol": "socks5",
-    "ip": "47.247.131.42",
+    "ip": "117.201.242.124",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://103.157.23.220:1080",
-    "protocol": "socks5",
-    "ip": "103.157.23.220",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Nagpur"
-    }
-  },
-  {
-    "proxy": "socks5://103.101.233.73:1080",
-    "protocol": "socks5",
-    "ip": "103.101.233.73",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Navi Mumbai"
+      "city": "Bhandāra"
     }
   },
   {
@@ -666,6 +497,19 @@
     "proxy": "socks5://47.247.130.50:1080",
     "protocol": "socks5",
     "ip": "47.247.130.50",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.129.238:1080",
+    "protocol": "socks5",
+    "ip": "47.247.129.238",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -699,32 +543,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Delhi"
-    }
-  },
-  {
-    "proxy": "socks5://103.62.95.44:1080",
-    "protocol": "socks5",
-    "ip": "103.62.95.44",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Delhi"
-    }
-  },
-  {
-    "proxy": "socks5://47.247.130.138:1080",
-    "protocol": "socks5",
-    "ip": "47.247.130.138",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
     }
   },
   {
@@ -780,19 +598,6 @@
     }
   },
   {
-    "proxy": "socks5://47.247.129.186:1080",
-    "protocol": "socks5",
-    "ip": "47.247.129.186",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://117.240.56.243:1080",
     "protocol": "socks5",
     "ip": "117.240.56.243",
@@ -816,19 +621,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Gorakhpur"
-    }
-  },
-  {
-    "proxy": "socks5://182.78.248.250:1080",
-    "protocol": "socks5",
-    "ip": "182.78.248.250",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pune"
     }
   },
   {
@@ -923,29 +715,16 @@
     }
   },
   {
-    "proxy": "socks5://103.36.49.18:1080",
+    "proxy": "socks5://103.156.18.138:1080",
     "protocol": "socks5",
-    "ip": "103.36.49.18",
+    "ip": "103.156.18.138",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://103.142.161.35:1080",
-    "protocol": "socks5",
-    "ip": "103.142.161.35",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
+      "city": "Bengaluru"
     }
   },
   {
@@ -962,29 +741,16 @@
     }
   },
   {
-    "proxy": "socks5://112.196.124.146:1080",
+    "proxy": "socks5://103.146.235.253:1080",
     "protocol": "socks5",
-    "ip": "112.196.124.146",
+    "ip": "103.146.235.253",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Ludhiana"
-    }
-  },
-  {
-    "proxy": "socks5://103.193.255.99:1080",
-    "protocol": "socks5",
-    "ip": "103.193.255.99",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kota"
+      "city": "Unknown"
     }
   },
   {
@@ -1001,6 +767,45 @@
     }
   },
   {
+    "proxy": "socks5://61.246.71.227:1080",
+    "protocol": "socks5",
+    "ip": "61.246.71.227",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://136.232.211.214:1080",
+    "protocol": "socks5",
+    "ip": "136.232.211.214",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Coimbatore"
+    }
+  },
+  {
+    "proxy": "socks4://103.70.145.139:5678",
+    "protocol": "socks4",
+    "ip": "103.70.145.139",
+    "port": 5678,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mathura"
+    }
+  },
+  {
     "proxy": "socks4://123.253.124.28:5678",
     "protocol": "socks4",
     "ip": "123.253.124.28",
@@ -1011,32 +816,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Udaipur"
-    }
-  },
-  {
-    "proxy": "socks4://103.204.55.221:1080",
-    "protocol": "socks4",
-    "ip": "103.204.55.221",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Indore"
-    }
-  },
-  {
-    "proxy": "socks4://103.204.54.50:1080",
-    "protocol": "socks4",
-    "ip": "103.204.54.50",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Indore"
     }
   },
   {
@@ -1079,16 +858,16 @@
     }
   },
   {
-    "proxy": "socks4://49.207.177.65:5678",
+    "proxy": "socks4://43.242.227.10:9051",
     "protocol": "socks4",
-    "ip": "49.207.177.65",
-    "port": 5678,
+    "ip": "43.242.227.10",
+    "port": 9051,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Chennai"
+      "city": "Pune"
     }
   },
   {
@@ -1102,19 +881,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://119.235.50.78:4153",
-    "protocol": "socks4",
-    "ip": "119.235.50.78",
-    "port": 4153,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Visakhapatnam"
     }
   },
   {
@@ -1154,6 +920,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Faizabad"
+    }
+  },
+  {
+    "proxy": "socks4://103.146.170.33:5678",
+    "protocol": "socks4",
+    "ip": "103.146.170.33",
+    "port": 5678,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Nalgonda"
     }
   },
   {
@@ -1209,19 +988,6 @@
     }
   },
   {
-    "proxy": "socks4://103.83.252.61:1080",
-    "protocol": "socks4",
-    "ip": "103.83.252.61",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks4://111.90.169.178:5678",
     "protocol": "socks4",
     "ip": "111.90.169.178",
@@ -1232,19 +998,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://103.48.181.189:4145",
-    "protocol": "socks4",
-    "ip": "103.48.181.189",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ponneri"
     }
   },
   {
@@ -1287,6 +1040,19 @@
     }
   },
   {
+    "proxy": "socks4://45.118.74.113:4153",
+    "protocol": "socks4",
+    "ip": "45.118.74.113",
+    "port": 4153,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Vijayawada"
+    }
+  },
+  {
     "proxy": "socks4://150.129.109.14:5678",
     "protocol": "socks4",
     "ip": "150.129.109.14",
@@ -1297,19 +1063,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Kolkata"
-    }
-  },
-  {
-    "proxy": "socks4://43.230.196.98:48200",
-    "protocol": "socks4",
-    "ip": "43.230.196.98",
-    "port": 48200,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Greater Noida"
     }
   },
   {
@@ -1326,16 +1079,29 @@
     }
   },
   {
-    "proxy": "socks4://45.116.114.37:5678",
+    "proxy": "socks4://103.254.57.227:48293",
     "protocol": "socks4",
-    "ip": "45.116.114.37",
-    "port": 5678,
+    "ip": "103.254.57.227",
+    "port": 48293,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Madurai"
+      "city": "Sīkar"
+    }
+  },
+  {
+    "proxy": "socks4://103.60.138.65:4153",
+    "protocol": "socks4",
+    "ip": "103.60.138.65",
+    "port": 4153,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
     }
   },
   {
@@ -1404,19 +1170,6 @@
     }
   },
   {
-    "proxy": "socks4://103.74.227.130:56417",
-    "protocol": "socks4",
-    "ip": "103.74.227.130",
-    "port": 56417,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks4://45.126.169.217:4145",
     "protocol": "socks4",
     "ip": "45.126.169.217",
@@ -1430,19 +1183,6 @@
     }
   },
   {
-    "proxy": "socks4://103.74.227.177:56417",
-    "protocol": "socks4",
-    "ip": "103.74.227.177",
-    "port": 56417,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks4://45.249.79.105:3629",
     "protocol": "socks4",
     "ip": "45.249.79.105",
@@ -1453,19 +1193,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Guntur"
-    }
-  },
-  {
-    "proxy": "socks4://136.232.116.2:43314",
-    "protocol": "socks4",
-    "ip": "136.232.116.2",
-    "port": 43314,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Eluru"
     }
   },
   {
@@ -1547,6 +1274,19 @@
     }
   },
   {
+    "proxy": "socks4://103.206.105.193:3629",
+    "protocol": "socks4",
+    "ip": "103.206.105.193",
+    "port": 3629,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Vijayawada"
+    }
+  },
+  {
     "proxy": "socks4://103.210.29.193:31433",
     "protocol": "socks4",
     "ip": "103.210.29.193",
@@ -1573,6 +1313,19 @@
     }
   },
   {
+    "proxy": "socks4://45.249.78.193:3629",
+    "protocol": "socks4",
+    "ip": "45.249.78.193",
+    "port": 3629,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Darsi"
+    }
+  },
+  {
     "proxy": "socks4://103.85.103.129:5678",
     "protocol": "socks4",
     "ip": "103.85.103.129",
@@ -1583,19 +1336,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Navi Mumbai"
-    }
-  },
-  {
-    "proxy": "socks4://103.139.246.166:5678",
-    "protocol": "socks4",
-    "ip": "103.139.246.166",
-    "port": 5678,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
     }
   },
   {
@@ -1625,19 +1365,6 @@
     }
   },
   {
-    "proxy": "socks4://103.88.221.194:46450",
-    "protocol": "socks4",
-    "ip": "103.88.221.194",
-    "port": 46450,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Borivali"
-    }
-  },
-  {
     "proxy": "socks4://103.86.1.25:4145",
     "protocol": "socks4",
     "ip": "103.86.1.25",
@@ -1664,19 +1391,6 @@
     }
   },
   {
-    "proxy": "socks4://103.224.54.233:31433",
-    "protocol": "socks4",
-    "ip": "103.224.54.233",
-    "port": 31433,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kanpur"
-    }
-  },
-  {
     "proxy": "socks4://103.224.48.41:31433",
     "protocol": "socks4",
     "ip": "103.224.48.41",
@@ -1687,6 +1401,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://119.235.50.246:4153",
+    "protocol": "socks4",
+    "ip": "119.235.50.246",
+    "port": 4153,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Visakhapatnam"
     }
   },
   {
@@ -1755,58 +1482,6 @@
     }
   },
   {
-    "proxy": "socks4://116.66.188.44:10888",
-    "protocol": "socks4",
-    "ip": "116.66.188.44",
-    "port": 10888,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Bengaluru"
-    }
-  },
-  {
-    "proxy": "socks4://103.173.171.178:4153",
-    "protocol": "socks4",
-    "ip": "103.173.171.178",
-    "port": 4153,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kalaburagi"
-    }
-  },
-  {
-    "proxy": "socks4://103.105.40.13:4145",
-    "protocol": "socks4",
-    "ip": "103.105.40.13",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kumarapalayam"
-    }
-  },
-  {
-    "proxy": "socks4://103.48.183.113:4145",
-    "protocol": "socks4",
-    "ip": "103.48.183.113",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ponneri"
-    }
-  },
-  {
     "proxy": "socks4://103.86.1.41:4145",
     "protocol": "socks4",
     "ip": "103.86.1.41",
@@ -1833,16 +1508,16 @@
     }
   },
   {
-    "proxy": "socks4://202.179.83.169:51951",
+    "proxy": "socks4://45.117.29.137:10888",
     "protocol": "socks4",
-    "ip": "202.179.83.169",
-    "port": 51951,
+    "ip": "45.117.29.137",
+    "port": 10888,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Mumbai"
+      "city": "Bengaluru"
     }
   },
   {
@@ -1872,19 +1547,6 @@
     }
   },
   {
-    "proxy": "socks4://150.107.235.121:1080",
-    "protocol": "socks4",
-    "ip": "150.107.235.121",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Surat"
-    }
-  },
-  {
     "proxy": "socks4://103.79.165.217:1080",
     "protocol": "socks4",
     "ip": "103.79.165.217",
@@ -1895,19 +1557,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Bharatpur"
-    }
-  },
-  {
-    "proxy": "socks4://103.123.226.134:51951",
-    "protocol": "socks4",
-    "ip": "103.123.226.134",
-    "port": 51951,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
     }
   },
   {
@@ -1976,19 +1625,6 @@
     }
   },
   {
-    "proxy": "socks4://103.105.40.21:4145",
-    "protocol": "socks4",
-    "ip": "103.105.40.21",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kumarapalayam"
-    }
-  },
-  {
     "proxy": "socks4://210.16.86.105:5678",
     "protocol": "socks4",
     "ip": "210.16.86.105",
@@ -2028,35 +1664,9 @@
     }
   },
   {
-    "proxy": "socks4://103.85.103.6:5678",
-    "protocol": "socks4",
-    "ip": "103.85.103.6",
-    "port": 5678,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Navi Mumbai"
-    }
-  },
-  {
     "proxy": "socks4://103.105.40.9:4145",
     "protocol": "socks4",
     "ip": "103.105.40.9",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kumarapalayam"
-    }
-  },
-  {
-    "proxy": "socks4://103.105.40.241:4145",
-    "protocol": "socks4",
-    "ip": "103.105.40.241",
     "port": 4145,
     "https": false,
     "anonymity": "transparent",
@@ -2093,45 +1703,6 @@
     }
   },
   {
-    "proxy": "socks4://103.12.246.45:4145",
-    "protocol": "socks4",
-    "ip": "103.12.246.45",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://103.12.246.41:4145",
-    "protocol": "socks4",
-    "ip": "103.12.246.41",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://103.105.40.65:4145",
-    "protocol": "socks4",
-    "ip": "103.105.40.65",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kumarapalayam"
-    }
-  },
-  {
     "proxy": "socks4://103.174.159.177:1080",
     "protocol": "socks4",
     "ip": "103.174.159.177",
@@ -2142,19 +1713,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "socks4://103.231.45.145:1080",
-    "protocol": "socks4",
-    "ip": "103.231.45.145",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Indore"
     }
   },
   {
@@ -2181,19 +1739,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Kākināda"
-    }
-  },
-  {
-    "proxy": "socks4://103.12.246.173:4145",
-    "protocol": "socks4",
-    "ip": "103.12.246.173",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
     }
   },
   {
@@ -2236,19 +1781,6 @@
     }
   },
   {
-    "proxy": "socks4://103.61.102.126:1080",
-    "protocol": "socks4",
-    "ip": "103.61.102.126",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Faridabad"
-    }
-  },
-  {
     "proxy": "socks4://103.168.181.161:1080",
     "protocol": "socks4",
     "ip": "103.168.181.161",
@@ -2275,19 +1807,6 @@
     }
   },
   {
-    "proxy": "socks4://202.179.76.105:51951",
-    "protocol": "socks4",
-    "ip": "202.179.76.105",
-    "port": 51951,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
     "proxy": "socks4://103.164.176.50:1080",
     "protocol": "socks4",
     "ip": "103.164.176.50",
@@ -2298,32 +1817,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://103.143.146.23:1080",
-    "protocol": "socks4",
-    "ip": "103.143.146.23",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "socks4://183.82.122.219:1080",
-    "protocol": "socks4",
-    "ip": "183.82.122.219",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
     }
   },
   {
@@ -2340,16 +1833,16 @@
     }
   },
   {
-    "proxy": "socks4://111.223.3.83:4145",
+    "proxy": "socks4://43.225.72.1:1080",
     "protocol": "socks4",
-    "ip": "111.223.3.83",
-    "port": 4145,
+    "ip": "43.225.72.1",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Najafgarh"
+      "city": "Delhi"
     }
   },
   {
@@ -2405,6 +1898,32 @@
     }
   },
   {
+    "proxy": "socks4://122.179.153.215:1080",
+    "protocol": "socks4",
+    "ip": "122.179.153.215",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "proxy": "socks4://103.44.54.17:1080",
+    "protocol": "socks4",
+    "ip": "103.44.54.17",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Delhi"
+    }
+  },
+  {
     "proxy": "socks4://103.142.113.235:1080",
     "protocol": "socks4",
     "ip": "103.142.113.235",
@@ -2415,19 +1934,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://103.176.56.134:1080",
-    "protocol": "socks4",
-    "ip": "103.176.56.134",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Jewar"
     }
   },
   {
@@ -2444,16 +1950,29 @@
     }
   },
   {
-    "proxy": "socks4://117.201.152.26:5678",
+    "proxy": "socks4://117.232.130.45:1080",
     "protocol": "socks4",
-    "ip": "117.201.152.26",
-    "port": 5678,
+    "ip": "117.232.130.45",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Sonepur"
+      "city": "Siddipet"
+    }
+  },
+  {
+    "proxy": "https://45.114.142.178:443",
+    "protocol": "https",
+    "ip": "45.114.142.178",
+    "port": 443,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
     }
   },
   {
@@ -2480,6 +1999,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Mumbai"
+    }
+  },
+  {
+    "proxy": "https://103.104.73.130:443",
+    "protocol": "https",
+    "ip": "103.104.73.130",
+    "port": 443,
+    "https": true,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
     }
   },
   {
@@ -2577,19 +2109,6 @@
     "proxy": "https://103.251.94.188:443",
     "protocol": "https",
     "ip": "103.251.94.188",
-    "port": 443,
-    "https": true,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "https://103.251.94.10:443",
-    "protocol": "https",
-    "ip": "103.251.94.10",
     "port": 443,
     "https": true,
     "anonymity": "transparent",
@@ -2782,6 +2301,19 @@
     }
   },
   {
+    "proxy": "http://103.156.18.138:8080",
+    "protocol": "http",
+    "ip": "103.156.18.138",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Bengaluru"
+    }
+  },
+  {
     "proxy": "http://4.213.167.178:80",
     "protocol": "http",
     "ip": "4.213.167.178",
@@ -2847,185 +2379,29 @@
     }
   },
   {
-    "proxy": "http://202.179.95.190:8080",
+    "proxy": "http://115.245.103.218:8080",
     "protocol": "http",
-    "ip": "202.179.95.190",
+    "ip": "115.245.103.218",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Mumbai"
+      "city": "Unknown"
     }
   },
   {
-    "proxy": "socks4://14.98.96.251:1080",
+    "proxy": "socks4://110.227.211.253:1080",
     "protocol": "socks4",
-    "ip": "14.98.96.251",
+    "ip": "110.227.211.253",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://61.246.30.82:1080",
-    "protocol": "socks5",
-    "ip": "61.246.30.82",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://121.241.64.115:1080",
-    "protocol": "socks5",
-    "ip": "121.241.64.115",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pune"
-    }
-  },
-  {
-    "proxy": "socks4://117.232.130.45:1080",
-    "protocol": "socks4",
-    "ip": "117.232.130.45",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Siddipet"
-    }
-  },
-  {
-    "proxy": "socks5://106.51.80.113:1080",
-    "protocol": "socks5",
-    "ip": "106.51.80.113",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Bengaluru"
-    }
-  },
-  {
-    "proxy": "socks5://183.82.122.219:1080",
-    "protocol": "socks5",
-    "ip": "183.82.122.219",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "socks4://122.179.153.215:1080",
-    "protocol": "socks4",
-    "ip": "122.179.153.215",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "socks4://103.177.236.100:1080",
-    "protocol": "socks4",
-    "ip": "103.177.236.100",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://103.146.235.253:1080",
-    "protocol": "socks5",
-    "ip": "103.146.235.253",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://103.177.236.100:1080",
-    "protocol": "socks5",
-    "ip": "103.177.236.100",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://14.98.96.250:1080",
-    "protocol": "socks4",
-    "ip": "14.98.96.250",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://110.227.205.77:2045",
-    "protocol": "http",
-    "ip": "110.227.205.77",
-    "port": 2045,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "http://112.196.124.146:8080",
-    "protocol": "http",
-    "ip": "112.196.124.146",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ludhiana"
+      "city": "Ahmedabad"
     }
   },
   {
@@ -3042,9 +2418,9 @@
     }
   },
   {
-    "proxy": "socks4://61.246.30.82:1080",
+    "proxy": "socks4://115.245.103.218:1080",
     "protocol": "socks4",
-    "ip": "61.246.30.82",
+    "ip": "115.245.103.218",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3055,48 +2431,48 @@
     }
   },
   {
-    "proxy": "http://183.82.122.219:8080",
-    "protocol": "http",
-    "ip": "183.82.122.219",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://114.79.168.18:8080",
-    "protocol": "http",
-    "ip": "114.79.168.18",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Navi Mumbai"
-    }
-  },
-  {
-    "proxy": "socks4://114.79.168.18:1080",
-    "protocol": "socks4",
-    "ip": "114.79.168.18",
+    "proxy": "socks5://122.160.175.87:1080",
+    "protocol": "socks5",
+    "ip": "122.160.175.87",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Navi Mumbai"
+      "city": "Delhi"
     }
   },
   {
-    "proxy": "socks5://47.247.129.238:1080",
+    "proxy": "socks5://103.177.236.100:1080",
     "protocol": "socks5",
-    "ip": "47.247.129.238",
+    "ip": "103.177.236.100",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://112.196.124.146:1080",
+    "protocol": "socks5",
+    "ip": "112.196.124.146",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Ludhiana"
+    }
+  },
+  {
+    "proxy": "socks5://103.80.160.66:1080",
+    "protocol": "socks5",
+    "ip": "103.80.160.66",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3120,16 +2496,29 @@
     }
   },
   {
-    "proxy": "socks4://182.78.248.250:1080",
-    "protocol": "socks4",
-    "ip": "182.78.248.250",
+    "proxy": "http://49.207.7.77:8080",
+    "protocol": "http",
+    "ip": "49.207.7.77",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.130.54:1080",
+    "protocol": "socks5",
+    "ip": "47.247.130.54",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Pune"
+      "city": "Unknown"
     }
   },
   {
@@ -3146,36 +2535,10 @@
     }
   },
   {
-    "proxy": "socks5://115.245.103.218:1080",
-    "protocol": "socks5",
-    "ip": "115.245.103.218",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://103.80.160.66:1080",
-    "protocol": "socks4",
-    "ip": "103.80.160.66",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://122.179.153.215:1080",
-    "protocol": "socks5",
-    "ip": "122.179.153.215",
-    "port": 1080,
+    "proxy": "http://110.227.205.77:2045",
+    "protocol": "http",
+    "ip": "110.227.205.77",
+    "port": 2045,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -3185,23 +2548,101 @@
     }
   },
   {
-    "proxy": "socks5://183.82.122.224:1080",
+    "proxy": "socks5://47.247.129.182:1080",
     "protocol": "socks5",
-    "ip": "183.82.122.224",
+    "ip": "47.247.129.182",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Hyderabad"
+      "city": "Unknown"
     }
   },
   {
-    "proxy": "http://103.92.162.122:8080",
+    "proxy": "socks5://121.241.64.115:1080",
+    "protocol": "socks5",
+    "ip": "121.241.64.115",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "socks4://14.98.96.250:1080",
+    "protocol": "socks4",
+    "ip": "14.98.96.250",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://112.196.124.146:1080",
+    "protocol": "socks4",
+    "ip": "112.196.124.146",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Ludhiana"
+    }
+  },
+  {
+    "proxy": "socks5://14.98.96.250:1080",
+    "protocol": "socks5",
+    "ip": "14.98.96.250",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://114.79.168.18:1080",
+    "protocol": "socks4",
+    "ip": "114.79.168.18",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Navi Mumbai"
+    }
+  },
+  {
+    "proxy": "http://115.247.115.38:8080",
     "protocol": "http",
-    "ip": "103.92.162.122",
+    "ip": "115.247.115.38",
     "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Surat"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.130.154:1080",
+    "protocol": "socks5",
+    "ip": "47.247.130.154",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -3224,16 +2665,16 @@
     }
   },
   {
-    "proxy": "http://103.146.235.253:8080",
-    "protocol": "http",
-    "ip": "103.146.235.253",
-    "port": 8080,
+    "proxy": "socks5://182.78.248.250:1080",
+    "protocol": "socks5",
+    "ip": "182.78.248.250",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
+      "city": "Pune"
     }
   },
   {
@@ -3250,22 +2691,9 @@
     }
   },
   {
-    "proxy": "http://103.74.146.1:83",
-    "protocol": "http",
-    "ip": "103.74.146.1",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "New Delhi"
-    }
-  },
-  {
-    "proxy": "socks4://103.142.161.35:1080",
-    "protocol": "socks4",
-    "ip": "103.142.161.35",
+    "proxy": "socks5://14.195.126.126:1080",
+    "protocol": "socks5",
+    "ip": "14.195.126.126",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3276,35 +2704,22 @@
     }
   },
   {
-    "proxy": "socks4://122.160.175.87:1080",
-    "protocol": "socks4",
-    "ip": "122.160.175.87",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Delhi"
-    }
-  },
-  {
-    "proxy": "socks5://103.156.18.138:1080",
+    "proxy": "socks5://110.227.211.253:1080",
     "protocol": "socks5",
-    "ip": "103.156.18.138",
+    "ip": "110.227.211.253",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Bengaluru"
+      "city": "Ahmedabad"
     }
   },
   {
-    "proxy": "socks4://202.179.95.190:1080",
-    "protocol": "socks4",
-    "ip": "202.179.95.190",
+    "proxy": "socks5://110.227.205.77:1080",
+    "protocol": "socks5",
+    "ip": "110.227.205.77",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3315,9 +2730,61 @@
     }
   },
   {
-    "proxy": "socks4://115.245.103.218:1080",
-    "protocol": "socks4",
-    "ip": "115.245.103.218",
+    "proxy": "socks5://183.82.122.219:1080",
+    "protocol": "socks5",
+    "ip": "183.82.122.219",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.195.252.2:84",
+    "protocol": "http",
+    "ip": "103.195.252.2",
+    "port": 84,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Ranchi"
+    }
+  },
+  {
+    "proxy": "http://122.160.175.87:8080",
+    "protocol": "http",
+    "ip": "122.160.175.87",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Delhi"
+    }
+  },
+  {
+    "proxy": "socks5://43.242.227.10:9052",
+    "protocol": "socks5",
+    "ip": "43.242.227.10",
+    "port": 9052,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.130.138:1080",
+    "protocol": "socks5",
+    "ip": "47.247.130.138",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3328,16 +2795,55 @@
     }
   },
   {
-    "proxy": "http://103.135.70.9:8080",
+    "proxy": "socks5://103.180.255.130:1080",
+    "protocol": "socks5",
+    "ip": "103.180.255.130",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://183.82.122.224:1080",
+    "protocol": "socks5",
+    "ip": "183.82.122.224",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.48.71.2:83",
     "protocol": "http",
-    "ip": "103.135.70.9",
+    "ip": "103.48.71.2",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://122.187.52.182:8080",
+    "protocol": "http",
+    "ip": "122.187.52.182",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Jūnāgadh"
+      "city": "Lucknow"
     }
   },
   {
@@ -3367,48 +2873,61 @@
     }
   },
   {
-    "proxy": "http://103.159.249.145:8080",
+    "proxy": "socks5://115.245.103.218:1080",
+    "protocol": "socks5",
+    "ip": "115.245.103.218",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.146.235.253:8080",
     "protocol": "http",
-    "ip": "103.159.249.145",
+    "ip": "103.146.235.253",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Kurnool"
+      "city": "Unknown"
     }
   },
   {
-    "proxy": "socks4://112.196.124.146:1080",
+    "proxy": "http://117.240.151.205:8080",
+    "protocol": "http",
+    "ip": "117.240.151.205",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://106.51.80.113:1080",
+    "protocol": "socks5",
+    "ip": "106.51.80.113",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Bengaluru"
+    }
+  },
+  {
+    "proxy": "socks4://14.98.96.251:1080",
     "protocol": "socks4",
-    "ip": "112.196.124.146",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ludhiana"
-    }
-  },
-  {
-    "proxy": "socks5://122.160.175.87:1080",
-    "protocol": "socks5",
-    "ip": "122.160.175.87",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Delhi"
-    }
-  },
-  {
-    "proxy": "socks5://103.80.160.66:1080",
-    "protocol": "socks5",
-    "ip": "103.80.160.66",
+    "ip": "14.98.96.251",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3419,9 +2938,35 @@
     }
   },
   {
-    "proxy": "socks5://14.98.96.250:1080",
+    "proxy": "http://103.112.212.201:83",
+    "protocol": "http",
+    "ip": "103.112.212.201",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Ilkal"
+    }
+  },
+  {
+    "proxy": "http://114.79.168.18:8080",
+    "protocol": "http",
+    "ip": "114.79.168.18",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Navi Mumbai"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.131.42:1080",
     "protocol": "socks5",
-    "ip": "14.98.96.250",
+    "ip": "47.247.131.42",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3432,94 +2977,16 @@
     }
   },
   {
-    "proxy": "http://103.161.31.137:82",
-    "protocol": "http",
-    "ip": "103.161.31.137",
-    "port": 82,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.216.233.7:3129",
-    "protocol": "http",
-    "ip": "103.216.233.7",
-    "port": 3129,
+    "proxy": "socks5://47.247.131.98:1080",
+    "protocol": "socks5",
+    "ip": "47.247.131.98",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://110.227.205.77:1080",
-    "protocol": "socks5",
-    "ip": "110.227.205.77",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "socks4://183.82.122.224:1080",
-    "protocol": "socks4",
-    "ip": "183.82.122.224",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://122.160.175.87:8080",
-    "protocol": "http",
-    "ip": "122.160.175.87",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Delhi"
-    }
-  },
-  {
-    "proxy": "http://122.179.153.215:8080",
-    "protocol": "http",
-    "ip": "122.179.153.215",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "http://49.207.7.77:8080",
-    "protocol": "http",
-    "ip": "49.207.7.77",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
     }
   },
   {
@@ -3536,10 +3003,10 @@
     }
   },
   {
-    "proxy": "http://202.179.95.186:8080",
-    "protocol": "http",
-    "ip": "202.179.95.186",
-    "port": 8080,
+    "proxy": "socks4://202.179.95.190:1080",
+    "protocol": "socks4",
+    "ip": "202.179.95.190",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -3549,68 +3016,16 @@
     }
   },
   {
-    "proxy": "socks4://103.146.235.253:1080",
+    "proxy": "socks4://183.82.122.219:1080",
     "protocol": "socks4",
-    "ip": "103.146.235.253",
+    "ip": "183.82.122.219",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://103.156.18.138:1080",
-    "protocol": "socks4",
-    "ip": "103.156.18.138",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Bengaluru"
-    }
-  },
-  {
-    "proxy": "http://103.21.54.61:3128",
-    "protocol": "http",
-    "ip": "103.21.54.61",
-    "port": 3128,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://115.245.103.218:8080",
-    "protocol": "http",
-    "ip": "115.245.103.218",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://113.193.6.122:8080",
-    "protocol": "http",
-    "ip": "113.193.6.122",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kalyān"
+      "city": "Hyderabad"
     }
   },
   {
@@ -3627,62 +3042,10 @@
     }
   },
   {
-    "proxy": "socks4://27.107.144.244:1080",
-    "protocol": "socks4",
-    "ip": "27.107.144.244",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "http://103.48.69.98:84",
+    "proxy": "http://103.255.222.250:84",
     "protocol": "http",
-    "ip": "103.48.69.98",
+    "ip": "103.255.222.250",
     "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.2:83",
-    "protocol": "http",
-    "ip": "103.48.71.2",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.170:83",
-    "protocol": "http",
-    "ip": "103.48.71.170",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://116.212.176.34:8080",
-    "protocol": "http",
-    "ip": "116.212.176.34",
-    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -3692,75 +3055,62 @@
     }
   },
   {
-    "proxy": "http://103.146.170.193:83",
+    "proxy": "http://103.48.71.54:83",
     "protocol": "http",
-    "ip": "103.146.170.193",
+    "ip": "103.48.71.54",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Nalgonda"
+      "city": "Hyderabad"
     }
   },
   {
-    "proxy": "http://103.139.243.189:83",
+    "proxy": "http://112.196.124.146:8080",
     "protocol": "http",
-    "ip": "103.139.243.189",
+    "ip": "112.196.124.146",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Ludhiana"
+    }
+  },
+  {
+    "proxy": "http://103.48.68.67:83",
+    "protocol": "http",
+    "ip": "103.48.68.67",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Pimpri-Chinchwad"
+      "city": "Hyderabad"
     }
   },
   {
-    "proxy": "http://103.112.213.81:83",
+    "proxy": "http://103.122.60.2:8080",
     "protocol": "http",
-    "ip": "103.112.213.81",
+    "ip": "103.122.60.2",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Gajuwaka"
+    }
+  },
+  {
+    "proxy": "http://103.153.250.1:83",
+    "protocol": "http",
+    "ip": "103.153.250.1",
     "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ilkal"
-    }
-  },
-  {
-    "proxy": "http://103.230.150.58:8080",
-    "protocol": "http",
-    "ip": "103.230.150.58",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Thāne"
-    }
-  },
-  {
-    "proxy": "http://45.250.215.8:8080",
-    "protocol": "http",
-    "ip": "45.250.215.8",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "New Delhi"
-    }
-  },
-  {
-    "proxy": "http://203.192.217.6:8080",
-    "protocol": "http",
-    "ip": "203.192.217.6",
-    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -3770,9 +3120,9 @@
     }
   },
   {
-    "proxy": "http://14.98.96.250:8080",
+    "proxy": "http://103.66.12.225:8080",
     "protocol": "http",
-    "ip": "14.98.96.250",
+    "ip": "103.66.12.225",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -3796,9 +3146,22 @@
     }
   },
   {
-    "proxy": "http://103.172.254.145:84",
+    "proxy": "http://27.107.144.244:8080",
     "protocol": "http",
-    "ip": "103.172.254.145",
+    "ip": "27.107.144.244",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "proxy": "http://103.172.255.26:84",
+    "protocol": "http",
+    "ip": "103.172.255.26",
     "port": 84,
     "https": false,
     "anonymity": "transparent",
@@ -3809,49 +3172,36 @@
     }
   },
   {
-    "proxy": "http://103.48.68.82:83",
-    "protocol": "http",
-    "ip": "103.48.68.82",
-    "port": 83,
+    "proxy": "socks4://202.179.76.105:51951",
+    "protocol": "socks4",
+    "ip": "202.179.76.105",
+    "port": 51951,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Hyderabad"
+      "city": "Mumbai"
     }
   },
   {
-    "proxy": "http://103.49.166.145:82",
+    "proxy": "http://111.125.242.34:1111",
     "protocol": "http",
-    "ip": "103.49.166.145",
+    "ip": "111.125.242.34",
+    "port": 1111,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "proxy": "http://43.243.172.186:82",
+    "protocol": "http",
+    "ip": "43.243.172.186",
     "port": 82,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://103.151.17.209:8080",
-    "protocol": "http",
-    "ip": "103.151.17.209",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Aurangabad"
-    }
-  },
-  {
-    "proxy": "http://202.179.69.216:58080",
-    "protocol": "http",
-    "ip": "202.179.69.216",
-    "port": 58080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -3861,9 +3211,295 @@
     }
   },
   {
-    "proxy": "http://103.143.168.177:82",
+    "proxy": "socks4://27.107.144.244:1080",
+    "protocol": "socks4",
+    "ip": "27.107.144.244",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "proxy": "socks4://183.82.122.224:1080",
+    "protocol": "socks4",
+    "ip": "183.82.122.224",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "socks4://182.78.248.250:1080",
+    "protocol": "socks4",
+    "ip": "182.78.248.250",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "socks4://103.80.160.66:1080",
+    "protocol": "socks4",
+    "ip": "103.80.160.66",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://103.177.236.100:1080",
+    "protocol": "socks4",
+    "ip": "103.177.236.100",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://122.160.175.87:1080",
+    "protocol": "socks4",
+    "ip": "122.160.175.87",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Delhi"
+    }
+  },
+  {
+    "proxy": "http://110.227.211.253:8080",
     "protocol": "http",
-    "ip": "103.143.168.177",
+    "ip": "110.227.211.253",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Ahmedabad"
+    }
+  },
+  {
+    "proxy": "http://183.82.122.219:8080",
+    "protocol": "http",
+    "ip": "183.82.122.219",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.55.104.57:8080",
+    "protocol": "http",
+    "ip": "103.55.104.57",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.48.68.68:83",
+    "protocol": "http",
+    "ip": "103.48.68.68",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.55.106.81:8080",
+    "protocol": "http",
+    "ip": "103.55.106.81",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.130.90:1080",
+    "protocol": "socks5",
+    "ip": "47.247.130.90",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.129.218:1080",
+    "protocol": "socks5",
+    "ip": "47.247.129.218",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.163.245.64:83",
+    "protocol": "http",
+    "ip": "103.163.245.64",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Panipat"
+    }
+  },
+  {
+    "proxy": "http://202.179.95.190:8080",
+    "protocol": "http",
+    "ip": "202.179.95.190",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "proxy": "http://103.92.162.122:8080",
+    "protocol": "http",
+    "ip": "103.92.162.122",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://43.242.227.10:9051",
+    "protocol": "socks5",
+    "ip": "43.242.227.10",
+    "port": 9051,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "http://43.243.172.186:83",
+    "protocol": "http",
+    "ip": "43.243.172.186",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "http://113.193.6.122:8080",
+    "protocol": "http",
+    "ip": "113.193.6.122",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Kalyān"
+    }
+  },
+  {
+    "proxy": "http://103.171.194.52:82",
+    "protocol": "http",
+    "ip": "103.171.194.52",
+    "port": 82,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Byndoor"
+    }
+  },
+  {
+    "proxy": "http://139.59.59.122:8118",
+    "protocol": "http",
+    "ip": "139.59.59.122",
+    "port": 8118,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Bengaluru"
+    }
+  },
+  {
+    "proxy": "http://103.146.170.17:83",
+    "protocol": "http",
+    "ip": "103.146.170.17",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Nalgonda"
+    }
+  },
+  {
+    "proxy": "http://103.88.237.97:82",
+    "protocol": "http",
+    "ip": "103.88.237.97",
     "port": 82,
     "https": false,
     "anonymity": "transparent",
@@ -3871,97 +3507,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.174.161.6:8082",
-    "protocol": "http",
-    "ip": "103.174.161.6",
-    "port": 8082,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://61.246.30.82:8080",
-    "protocol": "http",
-    "ip": "61.246.30.82",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://43.251.215.1:8080",
-    "protocol": "http",
-    "ip": "43.251.215.1",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://103.88.237.73:83",
-    "protocol": "http",
-    "ip": "103.88.237.73",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.130.106.65:83",
-    "protocol": "http",
-    "ip": "103.130.106.65",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kolkata"
-    }
-  },
-  {
-    "proxy": "http://122.187.52.182:8080",
-    "protocol": "http",
-    "ip": "122.187.52.182",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Lucknow"
-    }
-  },
-  {
-    "proxy": "http://183.87.160.62:83",
-    "protocol": "http",
-    "ip": "183.87.160.62",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
     }
   },
   {
@@ -3978,9 +3523,87 @@
     }
   },
   {
-    "proxy": "socks5://47.247.129.194:1080",
+    "proxy": "http://103.72.101.61:3128",
+    "protocol": "http",
+    "ip": "103.72.101.61",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.48.68.126:83",
+    "protocol": "http",
+    "ip": "103.48.68.126",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://61.246.30.82:8080",
+    "protocol": "http",
+    "ip": "61.246.30.82",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.139.243.1:83",
+    "protocol": "http",
+    "ip": "103.139.243.1",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pimpri-Chinchwad"
+    }
+  },
+  {
+    "proxy": "socks5://163.53.204.178:9813",
     "protocol": "socks5",
-    "ip": "47.247.129.194",
+    "ip": "163.53.204.178",
+    "port": 9813,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://103.176.187.228:9090",
+    "protocol": "socks5",
+    "ip": "103.176.187.228",
+    "port": 9090,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "socks5://14.195.147.225:1080",
+    "protocol": "socks5",
+    "ip": "14.195.147.225",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3991,9 +3614,9 @@
     }
   },
   {
-    "proxy": "socks5://47.247.129.162:1080",
+    "proxy": "socks5://47.247.130.230:1080",
     "protocol": "socks5",
-    "ip": "47.247.129.162",
+    "ip": "47.247.130.230",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -4001,6 +3624,149 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.130.122:1080",
+    "protocol": "socks5",
+    "ip": "47.247.130.122",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.129.198:1080",
+    "protocol": "socks5",
+    "ip": "47.247.129.198",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://103.157.23.220:1080",
+    "protocol": "socks5",
+    "ip": "103.157.23.220",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Nagpur"
+    }
+  },
+  {
+    "proxy": "socks5://103.101.233.73:1080",
+    "protocol": "socks5",
+    "ip": "103.101.233.73",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Navi Mumbai"
+    }
+  },
+  {
+    "proxy": "socks5://103.62.95.44:1080",
+    "protocol": "socks5",
+    "ip": "103.62.95.44",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Delhi"
+    }
+  },
+  {
+    "proxy": "socks5://47.247.129.186:1080",
+    "protocol": "socks5",
+    "ip": "47.247.129.186",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://103.36.49.18:1080",
+    "protocol": "socks5",
+    "ip": "103.36.49.18",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://103.142.161.35:1080",
+    "protocol": "socks5",
+    "ip": "103.142.161.35",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://103.193.255.99:1080",
+    "protocol": "socks5",
+    "ip": "103.193.255.99",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Kota"
+    }
+  },
+  {
+    "proxy": "socks5://61.246.30.82:1080",
+    "protocol": "socks5",
+    "ip": "61.246.30.82",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://122.179.153.215:1080",
+    "protocol": "socks5",
+    "ip": "122.179.153.215",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
     }
   },
   {
@@ -4014,32 +3780,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Ratlām"
-    }
-  },
-  {
-    "proxy": "socks5://117.201.242.124:1080",
-    "protocol": "socks5",
-    "ip": "117.201.242.124",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Bhandāra"
-    }
-  },
-  {
-    "proxy": "socks5://110.227.211.253:1080",
-    "protocol": "socks5",
-    "ip": "110.227.211.253",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ahmedabad"
     }
   },
   {
@@ -4082,32 +3822,6 @@
     }
   },
   {
-    "proxy": "socks5://43.242.227.10:9052",
-    "protocol": "socks5",
-    "ip": "43.242.227.10",
-    "port": 9052,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pune"
-    }
-  },
-  {
-    "proxy": "socks5://43.242.227.10:9051",
-    "protocol": "socks5",
-    "ip": "43.242.227.10",
-    "port": 9051,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pune"
-    }
-  },
-  {
     "proxy": "socks5://103.215.216.13:9050",
     "protocol": "socks5",
     "ip": "103.215.216.13",
@@ -4134,19 +3848,6 @@
     }
   },
   {
-    "proxy": "socks5://47.247.130.54:1080",
-    "protocol": "socks5",
-    "ip": "47.247.130.54",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://45.114.63.131:9100",
     "protocol": "socks5",
     "ip": "45.114.63.131",
@@ -4157,19 +3858,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://43.242.227.10:9053",
-    "protocol": "socks5",
-    "ip": "43.242.227.10",
-    "port": 9053,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pune"
     }
   },
   {
@@ -5122,22 +4810,22 @@
     }
   },
   {
-    "proxy": "http://114.69.225.6:82",
+    "proxy": "http://203.192.217.6:8080",
     "protocol": "http",
-    "ip": "114.69.225.6",
-    "port": 82,
+    "ip": "203.192.217.6",
+    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Morādābād"
+      "city": "Delhi"
     }
   },
   {
-    "proxy": "http://103.226.26.26:8080",
+    "proxy": "http://122.179.153.215:8080",
     "protocol": "http",
-    "ip": "103.226.26.26",
+    "ip": "122.179.153.215",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -5148,29 +4836,120 @@
     }
   },
   {
-    "proxy": "http://103.55.104.57:8080",
+    "proxy": "http://103.148.62.1:8080",
     "protocol": "http",
-    "ip": "103.55.104.57",
+    "ip": "103.148.62.1",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
+      "city": "Mumbai"
     }
   },
   {
-    "proxy": "http://103.195.252.2:84",
+    "proxy": "http://103.88.237.73:83",
     "protocol": "http",
-    "ip": "103.195.252.2",
-    "port": 84,
+    "ip": "103.88.237.73",
+    "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Ranchi"
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://202.179.69.216:58080",
+    "protocol": "http",
+    "ip": "202.179.69.216",
+    "port": 58080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "http://117.203.165.37:8080",
+    "protocol": "http",
+    "ip": "117.203.165.37",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Jamshedpur"
+    }
+  },
+  {
+    "proxy": "http://103.161.30.141:82",
+    "protocol": "http",
+    "ip": "103.161.30.141",
+    "port": 82,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Penumantra"
+    }
+  },
+  {
+    "proxy": "http://103.130.106.145:83",
+    "protocol": "http",
+    "ip": "103.130.106.145",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Kolkata"
+    }
+  },
+  {
+    "proxy": "http://103.48.68.30:83",
+    "protocol": "http",
+    "ip": "103.48.68.30",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://114.69.225.6:83",
+    "protocol": "http",
+    "ip": "114.69.225.6",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Morādābād"
+    }
+  },
+  {
+    "proxy": "http://103.172.255.5:82",
+    "protocol": "http",
+    "ip": "103.172.255.5",
+    "port": 82,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
     }
   },
   {
@@ -5187,188 +4966,6 @@
     }
   },
   {
-    "proxy": "http://103.48.70.200:84",
-    "protocol": "http",
-    "ip": "103.48.70.200",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.48.68.139:84",
-    "protocol": "http",
-    "ip": "103.48.68.139",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://182.78.36.218:84",
-    "protocol": "http",
-    "ip": "182.78.36.218",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.146:82",
-    "protocol": "http",
-    "ip": "103.48.71.146",
-    "port": 82,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.139.243.1:83",
-    "protocol": "http",
-    "ip": "103.139.243.1",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pimpri-Chinchwad"
-    }
-  },
-  {
-    "proxy": "http://36.255.86.97:84",
-    "protocol": "http",
-    "ip": "36.255.86.97",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Bengaluru"
-    }
-  },
-  {
-    "proxy": "http://103.112.212.201:83",
-    "protocol": "http",
-    "ip": "103.112.212.201",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ilkal"
-    }
-  },
-  {
-    "proxy": "http://103.41.32.185:58080",
-    "protocol": "http",
-    "ip": "103.41.32.185",
-    "port": 58080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.142:84",
-    "protocol": "http",
-    "ip": "103.48.71.142",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.88.237.97:84",
-    "protocol": "http",
-    "ip": "103.88.237.97",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://111.125.242.34:80",
-    "protocol": "http",
-    "ip": "111.125.242.34",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "http://103.171.55.34:82",
-    "protocol": "http",
-    "ip": "103.171.55.34",
-    "port": 82,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://103.143.168.177:84",
-    "protocol": "http",
-    "ip": "103.143.168.177",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://110.227.211.253:8080",
-    "protocol": "http",
-    "ip": "110.227.211.253",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Ahmedabad"
-    }
-  },
-  {
     "proxy": "http://103.125.154.1:8080",
     "protocol": "http",
     "ip": "103.125.154.1",
@@ -5382,10 +4979,75 @@
     }
   },
   {
-    "proxy": "http://43.243.172.186:82",
+    "proxy": "http://103.171.55.34:83",
     "protocol": "http",
-    "ip": "43.243.172.186",
-    "port": 82,
+    "ip": "103.171.55.34",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://14.98.96.250:8080",
+    "protocol": "http",
+    "ip": "14.98.96.250",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.161.30.141:84",
+    "protocol": "http",
+    "ip": "103.161.30.141",
+    "port": 84,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Penumantra"
+    }
+  },
+  {
+    "proxy": "http://136.232.116.2:48976",
+    "protocol": "http",
+    "ip": "136.232.116.2",
+    "port": 48976,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Eluru"
+    }
+  },
+  {
+    "proxy": "http://103.135.70.9:8080",
+    "protocol": "http",
+    "ip": "103.135.70.9",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Jūnāgadh"
+    }
+  },
+  {
+    "proxy": "http://103.139.242.173:83",
+    "protocol": "http",
+    "ip": "103.139.242.173",
+    "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -5395,29 +5057,29 @@
     }
   },
   {
-    "proxy": "http://103.163.245.64:83",
+    "proxy": "http://36.255.85.33:84",
     "protocol": "http",
-    "ip": "103.163.245.64",
-    "port": 83,
+    "ip": "36.255.85.33",
+    "port": 84,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Panipat"
+      "city": "Bengaluru"
     }
   },
   {
-    "proxy": "http://103.135.189.157:83",
+    "proxy": "http://103.48.69.33:84",
     "protocol": "http",
-    "ip": "103.135.189.157",
-    "port": 83,
+    "ip": "103.48.69.33",
+    "port": 84,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Tiruchirappalli"
+      "city": "Hyderabad"
     }
   },
   {
@@ -5434,9 +5096,9 @@
     }
   },
   {
-    "proxy": "http://103.48.68.126:83",
+    "proxy": "http://103.48.68.28:83",
     "protocol": "http",
-    "ip": "103.48.68.126",
+    "ip": "103.48.68.28",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
@@ -5444,32 +5106,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.139.242.173:82",
-    "protocol": "http",
-    "ip": "103.139.242.173",
-    "port": 82,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pune"
-    }
-  },
-  {
-    "proxy": "http://103.21.68.208:82",
-    "protocol": "http",
-    "ip": "103.21.68.208",
-    "port": 82,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Murlinagar"
     }
   },
   {
@@ -5486,19 +5122,6 @@
     }
   },
   {
-    "proxy": "http://45.119.113.65:83",
-    "protocol": "http",
-    "ip": "45.119.113.65",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
     "proxy": "http://45.116.230.79:8080",
     "protocol": "http",
     "ip": "45.116.230.79",
@@ -5509,6 +5132,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Kochi"
+    }
+  },
+  {
+    "proxy": "http://43.249.227.186:83",
+    "protocol": "http",
+    "ip": "43.249.227.186",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
     }
   },
   {
@@ -5525,94 +5161,42 @@
     }
   },
   {
-    "proxy": "http://103.87.171.106:32650",
+    "proxy": "http://43.230.197.213:8080",
     "protocol": "http",
-    "ip": "103.87.171.106",
-    "port": 32650,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Jaipur"
-    }
-  },
-  {
-    "proxy": "http://103.136.82.252:83",
-    "protocol": "http",
-    "ip": "103.136.82.252",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Jamshedpur"
-    }
-  },
-  {
-    "proxy": "http://45.127.223.181:8080",
-    "protocol": "http",
-    "ip": "45.127.223.181",
+    "ip": "43.230.197.213",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
+      "city": "Bijnor"
     }
   },
   {
-    "proxy": "http://103.177.235.207:83",
+    "proxy": "http://103.178.176.9:8080",
     "protocol": "http",
-    "ip": "103.177.235.207",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Bhatkal"
-    }
-  },
-  {
-    "proxy": "http://103.255.146.238:8080",
-    "protocol": "http",
-    "ip": "103.255.146.238",
+    "ip": "103.178.176.9",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Hyderabad"
+      "city": "Kolasib"
     }
   },
   {
-    "proxy": "http://103.135.189.173:83",
+    "proxy": "http://183.87.160.62:83",
     "protocol": "http",
-    "ip": "103.135.189.173",
+    "ip": "183.87.160.62",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Tiruchirappalli"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.70:83",
-    "protocol": "http",
-    "ip": "103.48.71.70",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
+      "city": "Mumbai"
     }
   },
   {
@@ -5642,29 +5226,29 @@
     }
   },
   {
-    "proxy": "http://103.122.60.2:8080",
+    "proxy": "http://103.48.68.82:83",
     "protocol": "http",
-    "ip": "103.122.60.2",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Gajuwaka"
-    }
-  },
-  {
-    "proxy": "http://103.41.97.225:84",
-    "protocol": "http",
-    "ip": "103.41.97.225",
-    "port": 84,
+    "ip": "103.48.68.82",
+    "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
       "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://202.62.67.89:53281",
+    "protocol": "http",
+    "ip": "202.62.67.89",
+    "port": 53281,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Vizianagaram"
     }
   },
   {
@@ -5681,9 +5265,35 @@
     }
   },
   {
-    "proxy": "http://103.48.68.67:83",
+    "proxy": "http://103.135.189.2:84",
     "protocol": "http",
-    "ip": "103.48.68.67",
+    "ip": "103.135.189.2",
+    "port": 84,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Tiruchirappalli"
+    }
+  },
+  {
+    "proxy": "http://45.119.113.65:84",
+    "protocol": "http",
+    "ip": "45.119.113.65",
+    "port": 84,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.48.68.110:83",
+    "protocol": "http",
+    "ip": "103.48.68.110",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
@@ -5694,9 +5304,100 @@
     }
   },
   {
-    "proxy": "http://103.103.3.6:8080",
+    "proxy": "http://103.136.82.252:83",
     "protocol": "http",
-    "ip": "103.103.3.6",
+    "ip": "103.136.82.252",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Jamshedpur"
+    }
+  },
+  {
+    "proxy": "http://103.178.176.14:8080",
+    "protocol": "http",
+    "ip": "103.178.176.14",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Kolasib"
+    }
+  },
+  {
+    "proxy": "http://45.119.113.65:83",
+    "protocol": "http",
+    "ip": "45.119.113.65",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.169.154.4:82",
+    "protocol": "http",
+    "ip": "103.169.154.4",
+    "port": 82,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.153.250.65:83",
+    "protocol": "http",
+    "ip": "103.153.250.65",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Delhi"
+    }
+  },
+  {
+    "proxy": "http://103.48.69.25:84",
+    "protocol": "http",
+    "ip": "103.48.69.25",
+    "port": 84,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://125.20.128.196:3129",
+    "protocol": "http",
+    "ip": "125.20.128.196",
+    "port": 3129,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://43.245.136.225:8080",
+    "protocol": "http",
+    "ip": "43.245.136.225",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -5707,10 +5408,49 @@
     }
   },
   {
-    "proxy": "http://103.48.69.73:83",
+    "proxy": "http://103.139.242.1:82",
     "protocol": "http",
-    "ip": "103.48.69.73",
+    "ip": "103.139.242.1",
+    "port": 82,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pune"
+    }
+  },
+  {
+    "proxy": "http://103.51.21.138:83",
+    "protocol": "http",
+    "ip": "103.51.21.138",
     "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Durg"
+    }
+  },
+  {
+    "proxy": "http://103.226.26.26:8080",
+    "protocol": "http",
+    "ip": "103.226.26.26",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "proxy": "http://103.48.68.110:84",
+    "protocol": "http",
+    "ip": "103.48.68.110",
+    "port": 84,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -5720,35 +5460,22 @@
     }
   },
   {
-    "proxy": "http://103.161.30.17:83",
+    "proxy": "http://45.118.35.169:8080",
     "protocol": "http",
-    "ip": "103.161.30.17",
-    "port": 83,
+    "ip": "45.118.35.169",
+    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Eluru"
+      "city": "Unknown"
     }
   },
   {
-    "proxy": "http://202.62.75.38:83",
+    "proxy": "http://103.138.185.17:83",
     "protocol": "http",
-    "ip": "202.62.75.38",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Pālakollu"
-    }
-  },
-  {
-    "proxy": "http://103.138.185.81:83",
-    "protocol": "http",
-    "ip": "103.138.185.81",
+    "ip": "103.138.185.17",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
@@ -5759,22 +5486,22 @@
     }
   },
   {
-    "proxy": "http://103.148.39.38:84",
+    "proxy": "http://103.255.146.238:8080",
     "protocol": "http",
-    "ip": "103.148.39.38",
-    "port": 84,
+    "ip": "103.255.146.238",
+    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Bengaluru"
+      "city": "Hyderabad"
     }
   },
   {
-    "proxy": "http://103.60.136.57:8080",
+    "proxy": "http://45.112.52.26:8080",
     "protocol": "http",
-    "ip": "103.60.136.57",
+    "ip": "45.112.52.26",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -5785,36 +5512,10 @@
     }
   },
   {
-    "proxy": "http://103.137.85.29:83",
+    "proxy": "http://103.135.189.146:82",
     "protocol": "http",
-    "ip": "103.137.85.29",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.130:84",
-    "protocol": "http",
-    "ip": "103.48.71.130",
-    "port": 84,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.135.189.2:83",
-    "protocol": "http",
-    "ip": "103.135.189.2",
-    "port": 83,
+    "ip": "103.135.189.146",
+    "port": 82,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -5824,23 +5525,10 @@
     }
   },
   {
-    "proxy": "http://103.161.30.141:83",
+    "proxy": "http://103.48.68.110:82",
     "protocol": "http",
-    "ip": "103.161.30.141",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Penumantra"
-    }
-  },
-  {
-    "proxy": "http://103.125.160.178:80",
-    "protocol": "http",
-    "ip": "103.125.160.178",
-    "port": 80,
+    "ip": "103.48.68.110",
+    "port": 82,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -5850,55 +5538,29 @@
     }
   },
   {
-    "proxy": "http://103.21.68.208:83",
+    "proxy": "http://103.143.168.177:83",
     "protocol": "http",
-    "ip": "103.21.68.208",
+    "ip": "103.143.168.177",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Murlinagar"
+      "city": "Hyderabad"
     }
   },
   {
-    "proxy": "http://103.48.69.73:84",
+    "proxy": "http://103.49.166.193:84",
     "protocol": "http",
-    "ip": "103.48.69.73",
+    "ip": "103.49.166.193",
     "port": 84,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://13.233.172.115:23789",
-    "protocol": "http",
-    "ip": "13.233.172.115",
-    "port": 23789,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Mumbai"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.130:83",
-    "protocol": "http",
-    "ip": "103.48.71.130",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
+      "city": "Unknown"
     }
   },
   {
@@ -5938,6 +5600,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://202.179.95.186:8080",
+    "protocol": "http",
+    "ip": "202.179.95.186",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
     }
   },
   {
@@ -6110,9 +5785,9 @@
     }
   },
   {
-    "proxy": "http://103.172.255.26:84",
+    "proxy": "http://103.48.71.142:84",
     "protocol": "http",
-    "ip": "103.172.255.26",
+    "ip": "103.48.71.142",
     "port": 84,
     "https": false,
     "anonymity": "transparent",
@@ -6211,19 +5886,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Panipat"
-    }
-  },
-  {
-    "proxy": "http://103.48.71.54:83",
-    "protocol": "http",
-    "ip": "103.48.71.54",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
     }
   },
   {
@@ -6409,19 +6071,6 @@
     }
   },
   {
-    "proxy": "http://114.69.225.6:83",
-    "protocol": "http",
-    "ip": "114.69.225.6",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Morādābād"
-    }
-  },
-  {
     "proxy": "http://103.255.222.250:82",
     "protocol": "http",
     "ip": "103.255.222.250",
@@ -6432,19 +6081,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://103.130.106.145:83",
-    "protocol": "http",
-    "ip": "103.130.106.145",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kolkata"
     }
   },
   {
@@ -6497,6 +6133,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://111.125.242.34:80",
+    "protocol": "http",
+    "ip": "111.125.242.34",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Mumbai"
     }
   },
   {
@@ -6591,6 +6240,32 @@
     }
   },
   {
+    "proxy": "http://103.172.254.145:84",
+    "protocol": "http",
+    "ip": "103.172.254.145",
+    "port": 84,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.49.166.145:82",
+    "protocol": "http",
+    "ip": "103.49.166.145",
+    "port": 82,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Unknown"
+    }
+  },
+  {
     "proxy": "http://103.24.23.49:8080",
     "protocol": "http",
     "ip": "103.24.23.49",
@@ -6601,6 +6276,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.159.249.145:8080",
+    "protocol": "http",
+    "ip": "103.159.249.145",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Kurnool"
     }
   },
   {
@@ -6669,19 +6357,6 @@
     }
   },
   {
-    "proxy": "http://103.66.12.225:8080",
-    "protocol": "http",
-    "ip": "103.66.12.225",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "http://115.248.66.131:3129",
     "protocol": "http",
     "ip": "115.248.66.131",
@@ -6692,6 +6367,19 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.230.150.58:8080",
+    "protocol": "http",
+    "ip": "103.230.150.58",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Thāne"
     }
   },
   {
@@ -6773,6 +6461,19 @@
     }
   },
   {
+    "proxy": "http://103.112.213.81:83",
+    "protocol": "http",
+    "ip": "103.112.213.81",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Ilkal"
+    }
+  },
+  {
     "proxy": "http://103.23.236.162:8080",
     "protocol": "http",
     "ip": "103.23.236.162",
@@ -6809,19 +6510,6 @@
     "geolocation": {
       "country": "IN",
       "city": "Tiruchirappalli"
-    }
-  },
-  {
-    "proxy": "http://139.59.59.122:8118",
-    "protocol": "http",
-    "ip": "139.59.59.122",
-    "port": 8118,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Bengaluru"
     }
   },
   {
@@ -7098,19 +6786,6 @@
     }
   },
   {
-    "proxy": "http://103.138.185.17:83",
-    "protocol": "http",
-    "ip": "103.138.185.17",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Kota"
-    }
-  },
-  {
     "proxy": "http://45.119.113.65:82",
     "protocol": "http",
     "ip": "45.119.113.65",
@@ -7124,16 +6799,16 @@
     }
   },
   {
-    "proxy": "http://103.137.84.17:84",
+    "proxy": "http://45.250.215.8:8080",
     "protocol": "http",
-    "ip": "103.137.84.17",
-    "port": 84,
+    "ip": "45.250.215.8",
+    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Unknown"
+      "city": "New Delhi"
     }
   },
   {
@@ -7150,16 +6825,16 @@
     }
   },
   {
-    "proxy": "http://103.48.68.28:83",
+    "proxy": "http://43.243.174.26:82",
     "protocol": "http",
-    "ip": "103.48.68.28",
-    "port": 83,
+    "ip": "43.243.174.26",
+    "port": 82,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Hyderabad"
+      "city": "Pune"
     }
   },
   {
@@ -7176,6 +6851,19 @@
     }
   },
   {
+    "proxy": "http://103.146.170.193:82",
+    "protocol": "http",
+    "ip": "103.146.170.193",
+    "port": 82,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Nalgonda"
+    }
+  },
+  {
     "proxy": "http://45.127.56.194:84",
     "protocol": "http",
     "ip": "45.127.56.194",
@@ -7189,48 +6877,48 @@
     }
   },
   {
-    "proxy": "http://103.135.189.2:84",
+    "proxy": "http://103.136.82.252:84",
     "protocol": "http",
-    "ip": "103.135.189.2",
+    "ip": "103.136.82.252",
     "port": 84,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Tiruchirappalli"
+      "city": "Jamshedpur"
     }
   },
   {
-    "proxy": "http://103.135.189.6:82",
+    "proxy": "http://103.148.39.50:83",
     "protocol": "http",
-    "ip": "103.135.189.6",
-    "port": 82,
+    "ip": "103.148.39.50",
+    "port": 83,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Tiruchirappalli"
+      "city": "Bengaluru"
     }
   },
   {
-    "proxy": "http://154.84.248.138:8080",
+    "proxy": "http://202.62.67.209:53281",
     "protocol": "http",
-    "ip": "154.84.248.138",
-    "port": 8080,
+    "ip": "202.62.67.209",
+    "port": 53281,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Mumbai"
+      "city": "Vizianagaram"
     }
   },
   {
-    "proxy": "http://103.48.71.142:82",
+    "proxy": "http://103.48.71.130:82",
     "protocol": "http",
-    "ip": "103.48.71.142",
+    "ip": "103.48.71.130",
     "port": 82,
     "https": false,
     "anonymity": "transparent",
@@ -7241,22 +6929,35 @@
     }
   },
   {
-    "proxy": "http://103.122.60.213:8080",
+    "proxy": "http://103.174.161.6:8082",
     "protocol": "http",
-    "ip": "103.122.60.213",
-    "port": 8080,
+    "ip": "103.174.161.6",
+    "port": 8082,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Gajuwaka"
+      "city": "Unknown"
     }
   },
   {
-    "proxy": "http://117.240.151.205:8080",
+    "proxy": "http://103.48.68.29:83",
     "protocol": "http",
-    "ip": "117.240.151.205",
+    "ip": "103.48.68.29",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://43.251.215.1:8080",
+    "protocol": "http",
+    "ip": "43.251.215.1",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -7264,6 +6965,32 @@
     "geolocation": {
       "country": "IN",
       "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://103.48.71.146:83",
+    "protocol": "http",
+    "ip": "103.48.71.146",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "proxy": "http://103.48.71.114:83",
+    "protocol": "http",
+    "ip": "103.48.71.114",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Hyderabad"
     }
   },
   {
@@ -7280,49 +7007,10 @@
     }
   },
   {
-    "proxy": "http://43.249.227.186:83",
+    "proxy": "http://202.179.93.132:58080",
     "protocol": "http",
-    "ip": "43.249.227.186",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Hyderabad"
-    }
-  },
-  {
-    "proxy": "http://103.153.250.1:83",
-    "protocol": "http",
-    "ip": "103.153.250.1",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Delhi"
-    }
-  },
-  {
-    "proxy": "http://103.21.69.177:83",
-    "protocol": "http",
-    "ip": "103.21.69.177",
-    "port": 83,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "IN",
-      "city": "Murlinagar"
-    }
-  },
-  {
-    "proxy": "http://111.125.242.34:1111",
-    "protocol": "http",
-    "ip": "111.125.242.34",
-    "port": 1111,
+    "ip": "202.179.93.132",
+    "port": 58080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -7332,9 +7020,22 @@
     }
   },
   {
-    "proxy": "http://103.125.160.178:83",
+    "proxy": "http://103.139.243.189:83",
     "protocol": "http",
-    "ip": "103.125.160.178",
+    "ip": "103.139.243.189",
+    "port": 83,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "IN",
+      "city": "Pimpri-Chinchwad"
+    }
+  },
+  {
+    "proxy": "http://103.48.71.58:83",
+    "protocol": "http",
+    "ip": "103.48.71.58",
     "port": 83,
     "https": false,
     "anonymity": "transparent",
@@ -7345,16 +7046,16 @@
     }
   },
   {
-    "proxy": "http://103.48.68.67:82",
+    "proxy": "http://103.139.242.173:82",
     "protocol": "http",
-    "ip": "103.48.68.67",
+    "ip": "103.139.242.173",
     "port": 82,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "IN",
-      "city": "Hyderabad"
+      "city": "Pune"
     }
   }
 ]

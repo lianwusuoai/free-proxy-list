@@ -1,31 +1,5 @@
 [
   {
-    "proxy": "socks5://193.233.86.198:1080",
-    "protocol": "socks5",
-    "ip": "193.233.86.198",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://94.228.240.23:1080",
-    "protocol": "socks5",
-    "ip": "94.228.240.23",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
     "proxy": "socks5://37.18.73.60:5566",
     "protocol": "socks5",
     "ip": "37.18.73.60",
@@ -39,9 +13,9 @@
     }
   },
   {
-    "proxy": "socks5://134.19.149.8:1080",
+    "proxy": "socks5://188.75.3.66:1080",
     "protocol": "socks5",
-    "ip": "134.19.149.8",
+    "ip": "188.75.3.66",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -52,9 +26,9 @@
     }
   },
   {
-    "proxy": "socks5://95.84.178.39:1080",
+    "proxy": "socks5://82.149.217.54:1080",
     "protocol": "socks5",
-    "ip": "95.84.178.39",
+    "ip": "82.149.217.54",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -65,29 +39,16 @@
     }
   },
   {
-    "proxy": "socks5://213.27.29.153:51000",
+    "proxy": "socks5://178.205.98.80:1080",
     "protocol": "socks5",
-    "ip": "213.27.29.153",
-    "port": 51000,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Rostov-on-Don"
-    }
-  },
-  {
-    "proxy": "socks5://46.242.19.30:1080",
-    "protocol": "socks5",
-    "ip": "46.242.19.30",
+    "ip": "178.205.98.80",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Moscow"
+      "city": "Kazan'"
     }
   },
   {
@@ -104,22 +65,9 @@
     }
   },
   {
-    "proxy": "socks5://178.234.14.86:1080",
+    "proxy": "socks5://84.253.122.42:1080",
     "protocol": "socks5",
-    "ip": "178.234.14.86",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Lipetsk"
-    }
-  },
-  {
-    "proxy": "socks5://83.237.11.138:1080",
-    "protocol": "socks5",
-    "ip": "83.237.11.138",
+    "ip": "84.253.122.42",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -130,55 +78,16 @@
     }
   },
   {
-    "proxy": "socks5://95.64.183.46:1080",
+    "proxy": "socks5://80.82.54.243:1080",
     "protocol": "socks5",
-    "ip": "95.64.183.46",
+    "ip": "80.82.54.243",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks5://5.167.171.79:1080",
-    "protocol": "socks5",
-    "ip": "5.167.171.79",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Kirov"
-    }
-  },
-  {
-    "proxy": "socks5://109.124.73.231:1080",
-    "protocol": "socks5",
-    "ip": "109.124.73.231",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://78.110.155.229:1080",
-    "protocol": "socks5",
-    "ip": "78.110.155.229",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
+      "city": "Voronezh"
     }
   },
   {
@@ -195,32 +104,6 @@
     }
   },
   {
-    "proxy": "socks5://77.108.100.166:1080",
-    "protocol": "socks5",
-    "ip": "77.108.100.166",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks5://83.237.213.34:1080",
-    "protocol": "socks5",
-    "ip": "83.237.213.34",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
     "proxy": "socks5://194.186.5.83:1080",
     "protocol": "socks5",
     "ip": "194.186.5.83",
@@ -234,55 +117,16 @@
     }
   },
   {
-    "proxy": "socks5://91.215.189.234:1080",
+    "proxy": "socks5://80.72.116.106:1080",
     "protocol": "socks5",
-    "ip": "91.215.189.234",
+    "ip": "80.72.116.106",
     "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Bryansk"
-    }
-  },
-  {
-    "proxy": "socks5://31.41.227.175:2080",
-    "protocol": "socks5",
-    "ip": "31.41.227.175",
-    "port": 2080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://95.31.181.126:1080",
-    "protocol": "socks5",
-    "ip": "95.31.181.126",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks5://94.19.45.97:1080",
-    "protocol": "socks5",
-    "ip": "94.19.45.97",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
     }
   },
   {
@@ -299,100 +143,9 @@
     }
   },
   {
-    "proxy": "socks5://94.19.74.39:1080",
+    "proxy": "socks5://95.104.243.66:1080",
     "protocol": "socks5",
-    "ip": "94.19.74.39",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
-    }
-  },
-  {
-    "proxy": "socks5://83.174.229.42:1080",
-    "protocol": "socks5",
-    "ip": "83.174.229.42",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Ufa"
-    }
-  },
-  {
-    "proxy": "socks5://31.43.194.184:1081",
-    "protocol": "socks5",
-    "ip": "31.43.194.184",
-    "port": 1081,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://185.21.141.238:1080",
-    "protocol": "socks5",
-    "ip": "185.21.141.238",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks5://185.179.189.248:1080",
-    "protocol": "socks5",
-    "ip": "185.179.189.248",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks5://83.237.210.138:10808",
-    "protocol": "socks5",
-    "ip": "83.237.210.138",
-    "port": 10808,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks5://109.167.225.91:1080",
-    "protocol": "socks5",
-    "ip": "109.167.225.91",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
-    }
-  },
-  {
-    "proxy": "socks5://188.19.203.227:1080",
-    "protocol": "socks5",
-    "ip": "188.19.203.227",
+    "ip": "95.104.243.66",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -403,48 +156,87 @@
     }
   },
   {
-    "proxy": "socks5://178.176.118.74:1080",
+    "proxy": "socks5://188.17.153.86:11080",
     "protocol": "socks5",
-    "ip": "178.176.118.74",
+    "ip": "188.17.153.86",
+    "port": 11080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Perm"
+    }
+  },
+  {
+    "proxy": "socks5://89.208.34.183:1080",
+    "protocol": "socks5",
+    "ip": "89.208.34.183",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Yekaterinburg"
+      "city": "Reutov"
     }
   },
   {
-    "proxy": "socks5://87.249.245.96:1080",
+    "proxy": "socks5://188.233.187.89:1080",
     "protocol": "socks5",
-    "ip": "87.249.245.96",
+    "ip": "188.233.187.89",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Unknown"
+      "city": "Volgograd"
     }
   },
   {
-    "proxy": "socks5://95.83.154.186:1080",
+    "proxy": "socks5://95.165.108.201:1080",
     "protocol": "socks5",
-    "ip": "95.83.154.186",
+    "ip": "95.165.108.201",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Ryazan"
+      "city": "Moscow"
     }
   },
   {
-    "proxy": "socks5://78.109.137.53:1080",
+    "proxy": "socks5://95.31.250.169:1080",
     "protocol": "socks5",
-    "ip": "78.109.137.53",
+    "ip": "95.31.250.169",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://90.188.250.169:1080",
+    "protocol": "socks5",
+    "ip": "90.188.250.169",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Irkutsk"
+    }
+  },
+  {
+    "proxy": "socks5://78.107.58.51:1080",
+    "protocol": "socks5",
+    "ip": "78.107.58.51",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -468,23 +260,36 @@
     }
   },
   {
-    "proxy": "socks5://94.19.196.185:1080",
+    "proxy": "socks5://109.120.133.46:1080",
     "protocol": "socks5",
-    "ip": "94.19.196.185",
+    "ip": "109.120.133.46",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "St Petersburg"
+      "city": "Unknown"
     }
   },
   {
-    "proxy": "socks5://109.120.133.46:1080",
+    "proxy": "socks5://91.228.230.213:1080",
     "protocol": "socks5",
-    "ip": "109.120.133.46",
+    "ip": "91.228.230.213",
     "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Belgorod"
+    }
+  },
+  {
+    "proxy": "socks4://109.68.189.22:54643",
+    "protocol": "socks4",
+    "ip": "109.68.189.22",
+    "port": 54643,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -520,10 +325,10 @@
     }
   },
   {
-    "proxy": "socks4://185.216.18.138:44550",
+    "proxy": "socks4://89.250.148.154:4145",
     "protocol": "socks4",
-    "ip": "185.216.18.138",
-    "port": 44550,
+    "ip": "89.250.148.154",
+    "port": 4145,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -533,16 +338,29 @@
     }
   },
   {
-    "proxy": "socks4://94.253.95.241:3629",
+    "proxy": "socks4://92.255.190.64:4153",
     "protocol": "socks4",
-    "ip": "94.253.95.241",
-    "port": 3629,
+    "ip": "92.255.190.64",
+    "port": 4153,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Ivanteyevka"
+      "city": "Omsk"
+    }
+  },
+  {
+    "proxy": "socks4://92.39.69.134:11200",
+    "protocol": "socks4",
+    "ip": "92.39.69.134",
+    "port": 11200,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Kirov"
     }
   },
   {
@@ -572,32 +390,6 @@
     }
   },
   {
-    "proxy": "socks4://217.17.112.98:1080",
-    "protocol": "socks4",
-    "ip": "217.17.112.98",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Kovrov"
-    }
-  },
-  {
-    "proxy": "socks4://86.110.194.159:1080",
-    "protocol": "socks4",
-    "ip": "86.110.194.159",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks4://178.57.105.238:4145",
     "protocol": "socks4",
     "ip": "178.57.105.238",
@@ -624,6 +416,19 @@
     }
   },
   {
+    "proxy": "socks4://91.206.92.212:9050",
+    "protocol": "socks4",
+    "ip": "91.206.92.212",
+    "port": 9050,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Novosibirsk"
+    }
+  },
+  {
     "proxy": "socks4://178.57.106.43:4145",
     "protocol": "socks4",
     "ip": "178.57.106.43",
@@ -634,58 +439,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Cherepovets"
-    }
-  },
-  {
-    "proxy": "socks4://185.30.43.65:60606",
-    "protocol": "socks4",
-    "ip": "185.30.43.65",
-    "port": 60606,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://37.193.125.68:1090",
-    "protocol": "socks4",
-    "ip": "37.193.125.68",
-    "port": 1090,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Novosibirsk"
-    }
-  },
-  {
-    "proxy": "socks4://77.232.155.2:1080",
-    "protocol": "socks4",
-    "ip": "77.232.155.2",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://93.89.191.158:14080",
-    "protocol": "socks4",
-    "ip": "93.89.191.158",
-    "port": 14080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
     }
   },
   {
@@ -715,36 +468,10 @@
     }
   },
   {
-    "proxy": "socks4://95.46.105.163:4145",
+    "proxy": "socks4://79.175.41.237:1080",
     "protocol": "socks4",
-    "ip": "95.46.105.163",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Novosibirsk"
-    }
-  },
-  {
-    "proxy": "socks4://89.151.134.157:3629",
-    "protocol": "socks4",
-    "ip": "89.151.134.157",
-    "port": 3629,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Cheboksary"
-    }
-  },
-  {
-    "proxy": "socks4://213.210.67.186:3629",
-    "protocol": "socks4",
-    "ip": "213.210.67.186",
-    "port": 3629,
+    "ip": "79.175.41.237",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -754,10 +481,10 @@
     }
   },
   {
-    "proxy": "socks4://212.46.242.185:1080",
+    "proxy": "socks4://213.210.67.186:3629",
     "protocol": "socks4",
-    "ip": "212.46.242.185",
-    "port": 1080,
+    "ip": "213.210.67.186",
+    "port": 3629,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -780,84 +507,6 @@
     }
   },
   {
-    "proxy": "socks4://31.148.13.96:1080",
-    "protocol": "socks4",
-    "ip": "31.148.13.96",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks4://89.237.36.193:51549",
-    "protocol": "socks4",
-    "ip": "89.237.36.193",
-    "port": 51549,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Orsk"
-    }
-  },
-  {
-    "proxy": "socks4://194.61.234.161:1080",
-    "protocol": "socks4",
-    "ip": "194.61.234.161",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks4://89.237.36.129:51549",
-    "protocol": "socks4",
-    "ip": "89.237.36.129",
-    "port": 51549,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Orsk"
-    }
-  },
-  {
-    "proxy": "socks4://85.237.62.189:3629",
-    "protocol": "socks4",
-    "ip": "85.237.62.189",
-    "port": 3629,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Penza"
-    }
-  },
-  {
-    "proxy": "socks4://91.230.154.221:4145",
-    "protocol": "socks4",
-    "ip": "91.230.154.221",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Yekaterinburg"
-    }
-  },
-  {
     "proxy": "socks4://176.241.196.52:1080",
     "protocol": "socks4",
     "ip": "176.241.196.52",
@@ -871,62 +520,10 @@
     }
   },
   {
-    "proxy": "socks4://89.145.145.34:1080",
-    "protocol": "socks4",
-    "ip": "89.145.145.34",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks4://5.23.104.251:1080",
-    "protocol": "socks4",
-    "ip": "5.23.104.251",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Ryazan"
-    }
-  },
-  {
     "proxy": "socks4://46.8.48.143:1080",
     "protocol": "socks4",
     "ip": "46.8.48.143",
     "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks4://109.248.11.205:1080",
-    "protocol": "socks4",
-    "ip": "109.248.11.205",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks4://85.30.215.48:60541",
-    "protocol": "socks4",
-    "ip": "85.30.215.48",
-    "port": 60541,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -962,19 +559,6 @@
     }
   },
   {
-    "proxy": "https://84.237.50.68:444",
-    "protocol": "https",
-    "ip": "84.237.50.68",
-    "port": 444,
-    "https": true,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Krasnoobsk"
-    }
-  },
-  {
     "proxy": "https://193.233.75.115:443",
     "protocol": "https",
     "ip": "193.233.75.115",
@@ -1001,37 +585,11 @@
     }
   },
   {
-    "proxy": "https://82.202.156.180:443",
-    "protocol": "https",
-    "ip": "82.202.156.180",
-    "port": 443,
-    "https": true,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Yuzhno-Sakhalinsk"
-    }
-  },
-  {
     "proxy": "https://82.137.178.74:443",
     "protocol": "https",
     "ip": "82.137.178.74",
     "port": 443,
     "https": true,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://128.127.97.74:8080",
-    "protocol": "http",
-    "ip": "128.127.97.74",
-    "port": 8080,
-    "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
@@ -1131,9 +689,22 @@
     }
   },
   {
-    "proxy": "socks5://82.149.217.54:1080",
+    "proxy": "socks5://88.84.204.217:1080",
     "protocol": "socks5",
-    "ip": "82.149.217.54",
+    "ip": "88.84.204.217",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Noginsk"
+    }
+  },
+  {
+    "proxy": "socks5://194.87.232.240:1080",
+    "protocol": "socks5",
+    "ip": "194.87.232.240",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -1144,10 +715,10 @@
     }
   },
   {
-    "proxy": "socks4://83.237.210.138:10808",
+    "proxy": "socks4://194.61.234.161:1080",
     "protocol": "socks4",
-    "ip": "83.237.210.138",
-    "port": 10808,
+    "ip": "194.61.234.161",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -1157,9 +728,9 @@
     }
   },
   {
-    "proxy": "socks5://82.116.60.184:1080",
+    "proxy": "socks5://89.145.145.34:1080",
     "protocol": "socks5",
-    "ip": "82.116.60.184",
+    "ip": "89.145.145.34",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -1170,16 +741,367 @@
     }
   },
   {
-    "proxy": "socks5://188.17.153.86:11080",
+    "proxy": "socks5://78.110.155.229:1080",
     "protocol": "socks5",
-    "ip": "188.17.153.86",
-    "port": 11080,
+    "ip": "78.110.155.229",
+    "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Perm"
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://37.193.125.68:1090",
+    "protocol": "socks4",
+    "ip": "37.193.125.68",
+    "port": 1090,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Novosibirsk"
+    }
+  },
+  {
+    "proxy": "socks5://109.167.225.91:1080",
+    "protocol": "socks5",
+    "ip": "109.167.225.91",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks5://95.84.178.39:1080",
+    "protocol": "socks5",
+    "ip": "95.84.178.39",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://94.19.196.185:1080",
+    "protocol": "socks5",
+    "ip": "94.19.196.185",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks5://94.141.178.82:1088",
+    "protocol": "socks5",
+    "ip": "94.141.178.82",
+    "port": 1088,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "http://128.127.97.74:8080",
+    "protocol": "http",
+    "ip": "128.127.97.74",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://194.9.233.171:1080",
+    "protocol": "socks5",
+    "ip": "194.9.233.171",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "http://217.198.9.120:80",
+    "protocol": "http",
+    "ip": "217.198.9.120",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://31.148.13.96:1080",
+    "protocol": "socks4",
+    "ip": "31.148.13.96",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://83.237.82.146:1080",
+    "protocol": "socks5",
+    "ip": "83.237.82.146",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://109.120.133.46:1080",
+    "protocol": "socks4",
+    "ip": "109.120.133.46",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://83.237.213.34:1080",
+    "protocol": "socks5",
+    "ip": "83.237.213.34",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://95.31.181.126:1080",
+    "protocol": "socks5",
+    "ip": "95.31.181.126",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://188.134.95.74:1080",
+    "protocol": "socks5",
+    "ip": "188.134.95.74",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks4://93.89.191.158:14080",
+    "protocol": "socks4",
+    "ip": "93.89.191.158",
+    "port": 14080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://94.247.244.106:3128",
+    "protocol": "http",
+    "ip": "94.247.244.106",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks5://91.123.24.163:2080",
+    "protocol": "socks5",
+    "ip": "91.123.24.163",
+    "port": 2080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Odintsovo"
+    }
+  },
+  {
+    "proxy": "socks5://185.17.134.5:1080",
+    "protocol": "socks5",
+    "ip": "185.17.134.5",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://93.100.249.194:1080",
+    "protocol": "socks5",
+    "ip": "93.100.249.194",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "http://212.41.0.183:58080",
+    "protocol": "http",
+    "ip": "212.41.0.183",
+    "port": 58080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "http://185.103.134.36:8080",
+    "protocol": "http",
+    "ip": "185.103.134.36",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://212.44.134.166:3128",
+    "protocol": "http",
+    "ip": "212.44.134.166",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Novlyanka"
+    }
+  },
+  {
+    "proxy": "http://77.232.41.205:80",
+    "protocol": "http",
+    "ip": "77.232.41.205",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://77.238.237.253:41414",
+    "protocol": "socks5",
+    "ip": "77.238.237.253",
+    "port": 41414,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://89.188.124.8:1080",
+    "protocol": "socks5",
+    "ip": "89.188.124.8",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://5.17.10.172:8080",
+    "protocol": "http",
+    "ip": "5.17.10.172",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Korobitsyno"
+    }
+  },
+  {
+    "proxy": "socks5://78.110.158.176:1080",
+    "protocol": "socks5",
+    "ip": "78.110.158.176",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
     }
   },
   {
@@ -1193,6 +1115,409 @@
     "geolocation": {
       "country": "RU",
       "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks5://81.211.26.237:1080",
+    "protocol": "socks5",
+    "ip": "81.211.26.237",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://194.28.212.61:8118",
+    "protocol": "http",
+    "ip": "194.28.212.61",
+    "port": 8118,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Nevinnomyssk"
+    }
+  },
+  {
+    "proxy": "http://217.119.19.170:8080",
+    "protocol": "http",
+    "ip": "217.119.19.170",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks5://178.176.118.74:1080",
+    "protocol": "socks5",
+    "ip": "178.176.118.74",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Yekaterinburg"
+    }
+  },
+  {
+    "proxy": "http://92.241.108.185:8080",
+    "protocol": "http",
+    "ip": "92.241.108.185",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Smolensk"
+    }
+  },
+  {
+    "proxy": "http://89.175.174.210:8080",
+    "protocol": "http",
+    "ip": "89.175.174.210",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://193.233.86.198:1080",
+    "protocol": "socks5",
+    "ip": "193.233.86.198",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://94.228.240.23:1080",
+    "protocol": "socks5",
+    "ip": "94.228.240.23",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://134.19.149.8:1080",
+    "protocol": "socks5",
+    "ip": "134.19.149.8",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://213.27.29.153:51000",
+    "protocol": "socks5",
+    "ip": "213.27.29.153",
+    "port": 51000,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Rostov-on-Don"
+    }
+  },
+  {
+    "proxy": "socks5://46.242.19.30:1080",
+    "protocol": "socks5",
+    "ip": "46.242.19.30",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://178.234.14.86:1080",
+    "protocol": "socks5",
+    "ip": "178.234.14.86",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Lipetsk"
+    }
+  },
+  {
+    "proxy": "socks5://83.237.11.138:1080",
+    "protocol": "socks5",
+    "ip": "83.237.11.138",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://95.64.183.46:1080",
+    "protocol": "socks5",
+    "ip": "95.64.183.46",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://5.167.171.79:1080",
+    "protocol": "socks5",
+    "ip": "5.167.171.79",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Kirov"
+    }
+  },
+  {
+    "proxy": "socks5://109.124.73.231:1080",
+    "protocol": "socks5",
+    "ip": "109.124.73.231",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://77.108.100.166:1080",
+    "protocol": "socks5",
+    "ip": "77.108.100.166",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://91.215.189.234:1080",
+    "protocol": "socks5",
+    "ip": "91.215.189.234",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Bryansk"
+    }
+  },
+  {
+    "proxy": "socks5://31.41.227.175:2080",
+    "protocol": "socks5",
+    "ip": "31.41.227.175",
+    "port": 2080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://94.19.45.97:1080",
+    "protocol": "socks5",
+    "ip": "94.19.45.97",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks5://94.19.74.39:1080",
+    "protocol": "socks5",
+    "ip": "94.19.74.39",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "St Petersburg"
+    }
+  },
+  {
+    "proxy": "socks5://83.174.229.42:1080",
+    "protocol": "socks5",
+    "ip": "83.174.229.42",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Ufa"
+    }
+  },
+  {
+    "proxy": "socks5://31.43.194.184:1081",
+    "protocol": "socks5",
+    "ip": "31.43.194.184",
+    "port": 1081,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://185.21.141.238:1080",
+    "protocol": "socks5",
+    "ip": "185.21.141.238",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://185.179.189.248:1080",
+    "protocol": "socks5",
+    "ip": "185.179.189.248",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://83.237.210.138:10808",
+    "protocol": "socks5",
+    "ip": "83.237.210.138",
+    "port": 10808,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "socks5://188.19.203.227:1080",
+    "protocol": "socks5",
+    "ip": "188.19.203.227",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://87.249.245.96:1080",
+    "protocol": "socks5",
+    "ip": "87.249.245.96",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://95.83.154.186:1080",
+    "protocol": "socks5",
+    "ip": "95.83.154.186",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Ryazan"
+    }
+  },
+  {
+    "proxy": "socks5://78.109.137.53:1080",
+    "protocol": "socks5",
+    "ip": "78.109.137.53",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://82.116.60.184:1080",
+    "protocol": "socks5",
+    "ip": "82.116.60.184",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
     }
   },
   {
@@ -1222,35 +1547,9 @@
     }
   },
   {
-    "proxy": "http://77.232.41.205:80",
-    "protocol": "http",
-    "ip": "77.232.41.205",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://81.211.12.53:1080",
     "protocol": "socks5",
     "ip": "81.211.12.53",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://83.237.82.146:1080",
-    "protocol": "socks5",
-    "ip": "83.237.82.146",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -1287,32 +1586,6 @@
     }
   },
   {
-    "proxy": "socks5://93.100.249.194:1080",
-    "protocol": "socks5",
-    "ip": "93.100.249.194",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
-    }
-  },
-  {
-    "proxy": "http://92.241.108.185:8080",
-    "protocol": "http",
-    "ip": "92.241.108.185",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Smolensk"
-    }
-  },
-  {
     "proxy": "socks5://31.129.147.102:1080",
     "protocol": "socks5",
     "ip": "31.129.147.102",
@@ -1339,58 +1612,6 @@
     }
   },
   {
-    "proxy": "http://31.131.248.48:3129",
-    "protocol": "http",
-    "ip": "31.131.248.48",
-    "port": 3129,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
-    }
-  },
-  {
-    "proxy": "http://195.190.107.62:3389",
-    "protocol": "http",
-    "ip": "195.190.107.62",
-    "port": 3389,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.175.174.212:8080",
-    "protocol": "http",
-    "ip": "89.175.174.212",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://84.253.122.42:1080",
-    "protocol": "socks5",
-    "ip": "84.253.122.42",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://91.122.216.160:10888",
     "protocol": "socks5",
     "ip": "91.122.216.160",
@@ -1401,45 +1622,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Severodvinsk"
-    }
-  },
-  {
-    "proxy": "http://87.76.1.80:8080",
-    "protocol": "http",
-    "ip": "87.76.1.80",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Ulyanovsk"
-    }
-  },
-  {
-    "proxy": "socks4://147.45.42.90:9050",
-    "protocol": "socks4",
-    "ip": "147.45.42.90",
-    "port": 9050,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://188.191.18.66:15212",
-    "protocol": "http",
-    "ip": "188.191.18.66",
-    "port": 15212,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
     }
   },
   {
@@ -1456,19 +1638,6 @@
     }
   },
   {
-    "proxy": "http://217.198.9.120:80",
-    "protocol": "http",
-    "ip": "217.198.9.120",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://185.9.73.44:1080",
     "protocol": "socks5",
     "ip": "185.9.73.44",
@@ -1479,97 +1648,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Serpukhov"
-    }
-  },
-  {
-    "proxy": "http://217.119.19.170:8080",
-    "protocol": "http",
-    "ip": "217.119.19.170",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
-    }
-  },
-  {
-    "proxy": "http://92.39.129.50:1256",
-    "protocol": "http",
-    "ip": "92.39.129.50",
-    "port": 1256,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://78.107.58.51:1080",
-    "protocol": "socks5",
-    "ip": "78.107.58.51",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://91.224.77.229:8090",
-    "protocol": "http",
-    "ip": "91.224.77.229",
-    "port": 8090,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://88.204.22.105:8080",
-    "protocol": "http",
-    "ip": "88.204.22.105",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Tomsk"
-    }
-  },
-  {
-    "proxy": "http://185.167.120.183:8080",
-    "protocol": "http",
-    "ip": "185.167.120.183",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://130.193.73.7:10808",
-    "protocol": "http",
-    "ip": "130.193.73.7",
-    "port": 10808,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
     }
   },
   {
@@ -1622,45 +1700,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://89.208.34.183:1080",
-    "protocol": "socks5",
-    "ip": "89.208.34.183",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Reutov"
-    }
-  },
-  {
-    "proxy": "socks5://188.233.187.89:1080",
-    "protocol": "socks5",
-    "ip": "188.233.187.89",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Volgograd"
-    }
-  },
-  {
-    "proxy": "socks5://91.123.24.163:2080",
-    "protocol": "socks5",
-    "ip": "91.123.24.163",
-    "port": 2080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Odintsovo"
     }
   },
   {
@@ -1729,19 +1768,6 @@
     }
   },
   {
-    "proxy": "socks5://95.104.243.66:1080",
-    "protocol": "socks5",
-    "ip": "95.104.243.66",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://95.105.7.249:1080",
     "protocol": "socks5",
     "ip": "95.105.7.249",
@@ -1752,19 +1778,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Ufa"
-    }
-  },
-  {
-    "proxy": "socks5://178.205.98.80:1080",
-    "protocol": "socks5",
-    "ip": "178.205.98.80",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Kazan'"
     }
   },
   {
@@ -1843,19 +1856,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Irkutsk"
-    }
-  },
-  {
-    "proxy": "socks5://188.75.3.66:1080",
-    "protocol": "socks5",
-    "ip": "188.75.3.66",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
     }
   },
   {
@@ -1963,19 +1963,6 @@
     }
   },
   {
-    "proxy": "socks5://89.188.124.8:1080",
-    "protocol": "socks5",
-    "ip": "89.188.124.8",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://82.162.57.129:1080",
     "protocol": "socks5",
     "ip": "82.162.57.129",
@@ -1986,19 +1973,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Ussuriysk"
-    }
-  },
-  {
-    "proxy": "socks5://89.145.145.34:1080",
-    "protocol": "socks5",
-    "ip": "89.145.145.34",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
     }
   },
   {
@@ -2038,19 +2012,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Proletarskiy Gorodok"
-    }
-  },
-  {
-    "proxy": "socks5://194.9.233.171:1080",
-    "protocol": "socks5",
-    "ip": "194.9.233.171",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
     }
   },
   {
@@ -2119,19 +2080,6 @@
     }
   },
   {
-    "proxy": "socks5://80.82.54.243:1080",
-    "protocol": "socks5",
-    "ip": "80.82.54.243",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Voronezh"
-    }
-  },
-  {
     "proxy": "socks5://81.23.187.118:1080",
     "protocol": "socks5",
     "ip": "81.23.187.118",
@@ -2142,19 +2090,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Tolyatti"
-    }
-  },
-  {
-    "proxy": "socks5://81.211.26.237:1080",
-    "protocol": "socks5",
-    "ip": "81.211.26.237",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
     }
   },
   {
@@ -2181,19 +2116,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://188.134.95.74:1080",
-    "protocol": "socks5",
-    "ip": "188.134.95.74",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
     }
   },
   {
@@ -2252,19 +2174,6 @@
     "proxy": "socks5://212.115.59.74:1080",
     "protocol": "socks5",
     "ip": "212.115.59.74",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://78.110.158.176:1080",
-    "protocol": "socks5",
-    "ip": "78.110.158.176",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -2340,19 +2249,6 @@
     }
   },
   {
-    "proxy": "socks5://88.84.204.217:1080",
-    "protocol": "socks5",
-    "ip": "88.84.204.217",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Noginsk"
-    }
-  },
-  {
     "proxy": "socks5://31.163.202.186:9050",
     "protocol": "socks5",
     "ip": "31.163.202.186",
@@ -2363,19 +2259,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Surgut"
-    }
-  },
-  {
-    "proxy": "socks5://90.188.250.169:1080",
-    "protocol": "socks5",
-    "ip": "90.188.250.169",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Irkutsk"
     }
   },
   {
@@ -2405,19 +2288,6 @@
     }
   },
   {
-    "proxy": "socks5://194.87.232.240:1080",
-    "protocol": "socks5",
-    "ip": "194.87.232.240",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
     "proxy": "socks5://37.194.229.37:1080",
     "protocol": "socks5",
     "ip": "37.194.229.37",
@@ -2428,32 +2298,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Novosibirsk"
-    }
-  },
-  {
-    "proxy": "socks5://94.141.178.82:1088",
-    "protocol": "socks5",
-    "ip": "94.141.178.82",
-    "port": 1088,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "socks5://185.17.134.5:1080",
-    "protocol": "socks5",
-    "ip": "185.17.134.5",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
     }
   },
   {
@@ -2574,19 +2418,6 @@
     }
   },
   {
-    "proxy": "socks5://95.31.250.169:1080",
-    "protocol": "socks5",
-    "ip": "95.31.250.169",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
     "proxy": "socks5://81.3.182.222:5555",
     "protocol": "socks5",
     "ip": "81.3.182.222",
@@ -2678,19 +2509,6 @@
     }
   },
   {
-    "proxy": "socks5://77.238.237.253:41414",
-    "protocol": "socks5",
-    "ip": "77.238.237.253",
-    "port": 41414,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
     "proxy": "socks5://78.156.229.34:1080",
     "protocol": "socks5",
     "ip": "78.156.229.34",
@@ -2746,19 +2564,6 @@
     "proxy": "socks5://78.111.149.103:1080",
     "protocol": "socks5",
     "ip": "78.111.149.103",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://80.72.116.106:1080",
-    "protocol": "socks5",
-    "ip": "80.72.116.106",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
@@ -3312,19 +3117,6 @@
     "geolocation": {
       "country": "RU",
       "city": "Voronezh"
-    }
-  },
-  {
-    "proxy": "socks5://95.165.108.201:1080",
-    "protocol": "socks5",
-    "ip": "95.165.108.201",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
     }
   },
   {
@@ -14235,6 +14027,19 @@
     }
   },
   {
+    "proxy": "http://46.172.5.198:8080",
+    "protocol": "http",
+    "ip": "46.172.5.198",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Belgorod"
+    }
+  },
+  {
     "proxy": "http://77.50.183.34:8080",
     "protocol": "http",
     "ip": "77.50.183.34",
@@ -14248,75 +14053,10 @@
     }
   },
   {
-    "proxy": "http://5.17.10.172:8080",
+    "proxy": "http://91.103.212.92:3128",
     "protocol": "http",
-    "ip": "5.17.10.172",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Korobitsyno"
-    }
-  },
-  {
-    "proxy": "http://46.147.153.227:8080",
-    "protocol": "http",
-    "ip": "46.147.153.227",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Izhevsk"
-    }
-  },
-  {
-    "proxy": "http://5.129.219.69:3128",
-    "protocol": "http",
-    "ip": "5.129.219.69",
+    "ip": "91.103.212.92",
     "port": 3128,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Surgut"
-    }
-  },
-  {
-    "proxy": "http://81.177.6.63:3128",
-    "protocol": "http",
-    "ip": "81.177.6.63",
-    "port": 3128,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://85.237.39.139:8080",
-    "protocol": "http",
-    "ip": "85.237.39.139",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Zasechnoye"
-    }
-  },
-  {
-    "proxy": "http://82.148.13.136:80",
-    "protocol": "http",
-    "ip": "82.148.13.136",
-    "port": 80,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -14326,9 +14066,22 @@
     }
   },
   {
-    "proxy": "http://89.175.174.210:8080",
+    "proxy": "http://92.51.13.112:8080",
     "protocol": "http",
-    "ip": "89.175.174.210",
+    "ip": "92.51.13.112",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "http://178.20.183.236:8080",
+    "protocol": "http",
+    "ip": "178.20.183.236",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -14339,10 +14092,114 @@
     }
   },
   {
+    "proxy": "http://80.246.16.3:3128",
+    "protocol": "http",
+    "ip": "80.246.16.3",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://188.127.247.152:3128",
+    "protocol": "http",
+    "ip": "188.127.247.152",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow Oblast"
+    }
+  },
+  {
+    "proxy": "http://80.252.137.246:1194",
+    "protocol": "http",
+    "ip": "80.252.137.246",
+    "port": 1194,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
     "proxy": "http://178.217.99.33:3129",
     "protocol": "http",
     "ip": "178.217.99.33",
     "port": 3129,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://89.151.133.216:8080",
+    "protocol": "http",
+    "ip": "89.151.133.216",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Cheboksary"
+    }
+  },
+  {
+    "proxy": "http://91.207.183.126:443",
+    "protocol": "http",
+    "ip": "91.207.183.126",
+    "port": 443,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "http://185.78.113.230:81",
+    "protocol": "http",
+    "ip": "185.78.113.230",
+    "port": 81,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Chontaul"
+    }
+  },
+  {
+    "proxy": "http://188.226.89.87:8080",
+    "protocol": "http",
+    "ip": "188.226.89.87",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Yekaterinburg"
+    }
+  },
+  {
+    "proxy": "http://194.33.23.186:3128",
+    "protocol": "http",
+    "ip": "194.33.23.186",
+    "port": 3128,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -14365,22 +14222,9 @@
     }
   },
   {
-    "proxy": "http://46.172.5.198:8080",
+    "proxy": "http://185.167.120.182:8080",
     "protocol": "http",
-    "ip": "46.172.5.198",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Belgorod"
-    }
-  },
-  {
-    "proxy": "http://89.175.174.213:8080",
-    "protocol": "http",
-    "ip": "89.175.174.213",
+    "ip": "185.167.120.182",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -14388,6 +14232,19 @@
     "geolocation": {
       "country": "RU",
       "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://178.207.11.148:3129",
+    "protocol": "http",
+    "ip": "178.207.11.148",
+    "port": 3129,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Leninogorsk"
     }
   },
   {
@@ -14404,159 +14261,16 @@
     }
   },
   {
-    "proxy": "http://91.197.77.118:443",
+    "proxy": "http://85.175.232.22:7999",
     "protocol": "http",
-    "ip": "91.197.77.118",
-    "port": 443,
+    "ip": "85.175.232.22",
+    "port": 7999,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.237.35.10:37647",
-    "protocol": "http",
-    "ip": "89.237.35.10",
-    "port": 37647,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Orsk"
-    }
-  },
-  {
-    "proxy": "http://188.226.89.87:8080",
-    "protocol": "http",
-    "ip": "188.226.89.87",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Yekaterinburg"
-    }
-  },
-  {
-    "proxy": "http://212.41.0.183:58080",
-    "protocol": "http",
-    "ip": "212.41.0.183",
-    "port": 58080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "http://79.111.13.155:50625",
-    "protocol": "http",
-    "ip": "79.111.13.155",
-    "port": 50625,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "http://89.237.36.129:37647",
-    "protocol": "http",
-    "ip": "89.237.36.129",
-    "port": 37647,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Orsk"
-    }
-  },
-  {
-    "proxy": "http://185.144.60.130:8095",
-    "protocol": "http",
-    "ip": "185.144.60.130",
-    "port": 8095,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://91.122.216.160:8080",
-    "protocol": "http",
-    "ip": "91.122.216.160",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Severodvinsk"
-    }
-  },
-  {
-    "proxy": "http://93.91.112.247:41258",
-    "protocol": "http",
-    "ip": "93.91.112.247",
-    "port": 41258,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Tver"
-    }
-  },
-  {
-    "proxy": "http://80.252.137.246:1194",
-    "protocol": "http",
-    "ip": "80.252.137.246",
-    "port": 1194,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Moscow"
-    }
-  },
-  {
-    "proxy": "http://93.89.191.158:48080",
-    "protocol": "http",
-    "ip": "93.89.191.158",
-    "port": 48080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://178.20.183.236:8080",
-    "protocol": "http",
-    "ip": "178.20.183.236",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
+      "city": "Krasnodar"
     }
   },
   {
@@ -14573,16 +14287,107 @@
     }
   },
   {
-    "proxy": "http://91.103.212.92:3128",
+    "proxy": "http://89.237.33.113:37647",
     "protocol": "http",
-    "ip": "91.103.212.92",
+    "ip": "89.237.33.113",
+    "port": 37647,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orsk"
+    }
+  },
+  {
+    "proxy": "http://89.237.33.1:37647",
+    "protocol": "http",
+    "ip": "89.237.33.1",
+    "port": 37647,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orsk"
+    }
+  },
+  {
+    "proxy": "http://89.175.174.213:8080",
+    "protocol": "http",
+    "ip": "89.175.174.213",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://89.237.32.161:37647",
+    "protocol": "http",
+    "ip": "89.237.32.161",
+    "port": 37647,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orsk"
+    }
+  },
+  {
+    "proxy": "http://93.91.112.247:41258",
+    "protocol": "http",
+    "ip": "93.91.112.247",
+    "port": 41258,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Tver"
+    }
+  },
+  {
+    "proxy": "http://194.33.23.97:3128",
+    "protocol": "http",
+    "ip": "194.33.23.97",
     "port": 3128,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Moscow"
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://91.191.228.126:3128",
+    "protocol": "http",
+    "ip": "91.191.228.126",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Yekaterinburg"
+    }
+  },
+  {
+    "proxy": "http://45.8.88.156:8095",
+    "protocol": "http",
+    "ip": "45.8.88.156",
+    "port": 8095,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orenburg"
     }
   },
   {
@@ -14599,16 +14404,146 @@
     }
   },
   {
-    "proxy": "http://91.191.228.126:3128",
+    "proxy": "http://85.192.24.212:80",
     "protocol": "http",
-    "ip": "91.191.228.126",
+    "ip": "85.192.24.212",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://89.237.34.17:37647",
+    "protocol": "http",
+    "ip": "89.237.34.17",
+    "port": 37647,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orsk"
+    }
+  },
+  {
+    "proxy": "http://80.246.16.184:3128",
+    "protocol": "http",
+    "ip": "80.246.16.184",
     "port": 3128,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Yekaterinburg"
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://87.76.1.80:8080",
+    "protocol": "http",
+    "ip": "87.76.1.80",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Ulyanovsk"
+    }
+  },
+  {
+    "proxy": "http://80.246.16.160:3128",
+    "protocol": "http",
+    "ip": "80.246.16.160",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://89.237.33.65:37647",
+    "protocol": "http",
+    "ip": "89.237.33.65",
+    "port": 37647,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orsk"
+    }
+  },
+  {
+    "proxy": "http://89.237.33.126:37647",
+    "protocol": "http",
+    "ip": "89.237.33.126",
+    "port": 37647,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orsk"
+    }
+  },
+  {
+    "proxy": "http://91.122.216.160:8080",
+    "protocol": "http",
+    "ip": "91.122.216.160",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Severodvinsk"
+    }
+  },
+  {
+    "proxy": "http://88.204.22.105:8080",
+    "protocol": "http",
+    "ip": "88.204.22.105",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Tomsk"
+    }
+  },
+  {
+    "proxy": "http://92.39.129.50:1256",
+    "protocol": "http",
+    "ip": "92.39.129.50",
+    "port": 1256,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://89.237.32.65:37647",
+    "protocol": "http",
+    "ip": "89.237.32.65",
+    "port": 37647,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Orsk"
     }
   },
   {
@@ -14707,6 +14642,19 @@
     "protocol": "http",
     "ip": "94.141.178.82",
     "port": 1088,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Moscow"
+    }
+  },
+  {
+    "proxy": "http://79.111.13.155:50625",
+    "protocol": "http",
+    "ip": "79.111.13.155",
+    "port": 50625,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -14937,6 +14885,19 @@
     }
   },
   {
+    "proxy": "http://188.191.18.66:15212",
+    "protocol": "http",
+    "ip": "188.191.18.66",
+    "port": 15212,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
+    }
+  },
+  {
     "proxy": "http://93.191.63.227:8080",
     "protocol": "http",
     "ip": "93.191.63.227",
@@ -15038,6 +14999,19 @@
     "geolocation": {
       "country": "RU",
       "city": "Yekaterinburg"
+    }
+  },
+  {
+    "proxy": "http://91.197.77.118:443",
+    "protocol": "http",
+    "ip": "91.197.77.118",
+    "port": 443,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Unknown"
     }
   },
   {
@@ -15418,6 +15392,19 @@
     }
   },
   {
+    "proxy": "http://85.237.39.139:8080",
+    "protocol": "http",
+    "ip": "85.237.39.139",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Zasechnoye"
+    }
+  },
+  {
     "proxy": "http://89.237.36.193:37647",
     "protocol": "http",
     "ip": "89.237.36.193",
@@ -15480,6 +15467,19 @@
     "geolocation": {
       "country": "RU",
       "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://46.147.153.227:8080",
+    "protocol": "http",
+    "ip": "46.147.153.227",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Izhevsk"
     }
   },
   {
@@ -15847,19 +15847,6 @@
     }
   },
   {
-    "proxy": "http://185.167.120.182:8080",
-    "protocol": "http",
-    "ip": "185.167.120.182",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "http://78.85.188.110:1080",
     "protocol": "http",
     "ip": "78.85.188.110",
@@ -15951,35 +15938,48 @@
     }
   },
   {
-    "proxy": "http://178.207.11.148:3129",
+    "proxy": "http://91.203.179.72:65056",
     "protocol": "http",
-    "ip": "178.207.11.148",
+    "ip": "91.203.179.72",
+    "port": 65056,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "RU",
+      "city": "Smolensk"
+    }
+  },
+  {
+    "proxy": "http://80.246.16.160:3129",
+    "protocol": "http",
+    "ip": "80.246.16.160",
     "port": 3129,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Leninogorsk"
+      "city": "Unknown"
     }
   },
   {
-    "proxy": "http://80.82.55.71:80",
+    "proxy": "http://178.212.135.132:8080",
     "protocol": "http",
-    "ip": "80.82.55.71",
-    "port": 80,
+    "ip": "178.212.135.132",
+    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Voronezh"
+      "city": "Volgodonsk"
     }
   },
   {
-    "proxy": "http://91.218.244.153:8080",
+    "proxy": "http://147.45.187.104:8080",
     "protocol": "http",
-    "ip": "91.218.244.153",
+    "ip": "147.45.187.104",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
@@ -15990,29 +15990,16 @@
     }
   },
   {
-    "proxy": "http://89.151.133.216:8080",
+    "proxy": "http://185.125.103.230:3129",
     "protocol": "http",
-    "ip": "89.151.133.216",
-    "port": 8080,
+    "ip": "185.125.103.230",
+    "port": 3129,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "RU",
-      "city": "Cheboksary"
-    }
-  },
-  {
-    "proxy": "http://109.167.225.91:8080",
-    "protocol": "http",
-    "ip": "109.167.225.91",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "RU",
-      "city": "St Petersburg"
+      "city": "Unknown"
     }
   },
   {

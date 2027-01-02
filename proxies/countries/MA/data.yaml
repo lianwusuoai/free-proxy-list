@@ -18,3 +18,13 @@
   geolocation:
     country: MA
     city: Casablanca
+- proxy: http://41.251.223.251:5001
+  protocol: http
+  ip: 41.251.223.251
+  port: 5001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MA
+    city: Berrechid

@@ -13,32 +13,6 @@
     }
   },
   {
-    "proxy": "socks5://160.119.151.50:1080",
-    "protocol": "socks5",
-    "ip": "160.119.151.50",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "UG",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "socks5://137.63.233.122:1080",
-    "protocol": "socks5",
-    "ip": "137.63.233.122",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "UG",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "socks5://102.217.52.2:1080",
     "protocol": "socks5",
     "ip": "102.217.52.2",
@@ -104,10 +78,49 @@
     }
   },
   {
+    "proxy": "socks5://160.119.151.50:1080",
+    "protocol": "socks5",
+    "ip": "160.119.151.50",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "UG",
+      "city": "Unknown"
+    }
+  },
+  {
     "proxy": "http://41.220.217.60:8080",
     "protocol": "http",
     "ip": "41.220.217.60",
     "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "UG",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://137.63.233.122:1080",
+    "protocol": "socks5",
+    "ip": "137.63.233.122",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "UG",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "http://196.0.111.194:34638",
+    "protocol": "http",
+    "ip": "196.0.111.194",
+    "port": 34638,
     "https": false,
     "anonymity": "transparent",
     "score": 1,

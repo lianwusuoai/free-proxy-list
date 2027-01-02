@@ -1,5 +1,18 @@
 [
   {
+    "proxy": "socks5://78.28.76.38:1080",
+    "protocol": "socks5",
+    "ip": "78.28.76.38",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "EE",
+      "city": "Tallinn"
+    }
+  },
+  {
     "proxy": "socks4://185.157.111.3:5678",
     "protocol": "socks4",
     "ip": "185.157.111.3",

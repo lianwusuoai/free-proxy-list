@@ -13,19 +13,6 @@
     }
   },
   {
-    "proxy": "socks5://79.132.141.42:8080",
-    "protocol": "socks5",
-    "ip": "79.132.141.42",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CH",
-      "city": "Hünenberg"
-    }
-  },
-  {
     "proxy": "https://45.131.254.246:443",
     "protocol": "https",
     "ip": "45.131.254.246",
@@ -52,55 +39,29 @@
     }
   },
   {
-    "proxy": "socks4://79.132.141.42:8080",
-    "protocol": "socks4",
-    "ip": "79.132.141.42",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CH",
-      "city": "Hünenberg"
-    }
-  },
-  {
-    "proxy": "socks5://179.43.187.120:8080",
-    "protocol": "socks5",
-    "ip": "179.43.187.120",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CH",
-      "city": "Zurich"
-    }
-  },
-  {
-    "proxy": "http://179.43.187.120:1080",
+    "proxy": "http://83.79.154.242:3128",
     "protocol": "http",
-    "ip": "179.43.187.120",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "CH",
-      "city": "Zurich"
-    }
-  },
-  {
-    "proxy": "http://74.242.169.16:3128",
-    "protocol": "http",
-    "ip": "74.242.169.16",
+    "ip": "83.79.154.242",
     "port": 3128,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CH",
-      "city": "Zurich"
+      "city": "Locarno"
+    }
+  },
+  {
+    "proxy": "socks5://91.92.155.207:1080",
+    "protocol": "socks5",
+    "ip": "91.92.155.207",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CH",
+      "city": "Unknown"
     }
   },
   {
@@ -117,29 +78,55 @@
     }
   },
   {
-    "proxy": "http://62.220.129.81:8080",
+    "proxy": "http://179.43.187.120:8080",
     "protocol": "http",
-    "ip": "62.220.129.81",
+    "ip": "179.43.187.120",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CH",
-      "city": "La Tour-de-Peilz"
+      "city": "Zurich"
     }
   },
   {
-    "proxy": "socks5://91.92.155.207:1080",
-    "protocol": "socks5",
-    "ip": "91.92.155.207",
+    "proxy": "socks4://179.43.187.120:1080",
+    "protocol": "socks4",
+    "ip": "179.43.187.120",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "CH",
-      "city": "Unknown"
+      "city": "Zurich"
+    }
+  },
+  {
+    "proxy": "http://178.83.169.161:999",
+    "protocol": "http",
+    "ip": "178.83.169.161",
+    "port": 999,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CH",
+      "city": "Vevey"
+    }
+  },
+  {
+    "proxy": "socks5://79.132.141.42:8080",
+    "protocol": "socks5",
+    "ip": "79.132.141.42",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CH",
+      "city": "Hünenberg"
     }
   },
   {
@@ -348,6 +335,19 @@
     "geolocation": {
       "country": "CH",
       "city": "Geneva"
+    }
+  },
+  {
+    "proxy": "http://62.220.129.81:8080",
+    "protocol": "http",
+    "ip": "62.220.129.81",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "CH",
+      "city": "La Tour-de-Peilz"
     }
   },
   {

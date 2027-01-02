@@ -8,16 +8,6 @@
   geolocation:
     country: SE
     city: Stockholm
-- proxy: socks4://188.150.229.60:5678
-  protocol: socks4
-  ip: 188.150.229.60
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Lund
 - proxy: socks4://217.215.74.95:1080
   protocol: socks4
   ip: 217.215.74.95
@@ -38,26 +28,36 @@
   geolocation:
     country: SE
     city: Unknown
-- proxy: http://84.8.248.36:3128
+- proxy: http://194.14.207.87:80
   protocol: http
-  ip: 84.8.248.36
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
-- proxy: http://84.8.216.34:80
-  protocol: http
-  ip: 84.8.216.34
+  ip: 194.14.207.87
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Unknown
+    city: Falun
+- proxy: http://46.59.120.87:81
+  protocol: http
+  ip: 46.59.120.87
+  port: 81
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Laholm
+- proxy: http://194.14.207.87:8001
+  protocol: http
+  ip: 194.14.207.87
+  port: 8001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Falun
 - proxy: socks5://80.78.25.87:9050
   protocol: socks5
   ip: 80.78.25.87
@@ -618,26 +618,16 @@
   geolocation:
     country: SE
     city: Limhamn
-- proxy: http://46.59.120.87:81
+- proxy: http://84.8.248.36:3128
   protocol: http
-  ip: 46.59.120.87
-  port: 81
+  ip: 84.8.248.36
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Laholm
-- proxy: http://194.14.207.87:8001
-  protocol: http
-  ip: 194.14.207.87
-  port: 8001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Falun
+    city: Unknown
 - proxy: http://176.10.230.172:8080
   protocol: http
   ip: 176.10.230.172
@@ -648,16 +638,6 @@
   geolocation:
     country: SE
     city: Stockholm
-- proxy: http://185.157.160.159:8118
-  protocol: http
-  ip: 185.157.160.159
-  port: 8118
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
 - proxy: http://37.122.149.63:1080
   protocol: http
   ip: 37.122.149.63

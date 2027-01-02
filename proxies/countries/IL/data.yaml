@@ -8,56 +8,36 @@
   geolocation:
     country: IL
     city: Ramat Gan
-- proxy: https://51.17.99.116:45058
+- proxy: https://51.17.99.135:46089
+  protocol: https
+  ip: 51.17.99.135
+  port: 46089
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.17.99.116:1297
   protocol: https
   ip: 51.17.99.116
-  port: 45058
+  port: 1297
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
     city: Tel Aviv
-- proxy: https://51.17.99.135:38482
-  protocol: https
-  ip: 51.17.99.135
-  port: 38482
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
-- proxy: https://51.16.4.39:4285
+- proxy: https://51.16.4.39:21342
   protocol: https
   ip: 51.16.4.39
-  port: 4285
+  port: 21342
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
     city: Tel Aviv
-- proxy: https://51.17.99.135:32839
-  protocol: https
-  ip: 51.17.99.135
-  port: 32839
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
-- proxy: http://147.236.181.86:50009
-  protocol: http
-  ip: 147.236.181.86
-  port: 50009
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: '''Ezer'
 - proxy: socks5://80.65.211.149:8888
   protocol: socks5
   ip: 80.65.211.149
@@ -178,6 +158,16 @@
   geolocation:
     country: IL
     city: Jerusalem
+- proxy: http://147.236.181.86:50009
+  protocol: http
+  ip: 147.236.181.86
+  port: 50009
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: '''Ezer'
 - proxy: http://77.91.74.77:80
   protocol: http
   ip: 77.91.74.77
@@ -202,6 +192,16 @@
   protocol: http
   ip: 51.16.4.39
   port: 3767
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: http://51.17.99.135:15244
+  protocol: http
+  ip: 51.17.99.135
+  port: 15244
   https: false
   anonymity: transparent
   score: 1

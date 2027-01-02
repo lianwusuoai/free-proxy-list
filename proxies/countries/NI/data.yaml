@@ -8,16 +8,6 @@
   geolocation:
     country: NI
     city: Managua
-- proxy: http://170.80.16.67:3128
-  protocol: http
-  ip: 170.80.16.67
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NI
-    city: Managua
 - proxy: socks5://170.80.16.69:1080
   protocol: socks5
   ip: 170.80.16.69
@@ -48,10 +38,20 @@
   geolocation:
     country: NI
     city: Managua
-- proxy: http://181.119.103.237:999
+- proxy: http://170.80.16.67:3128
   protocol: http
-  ip: 181.119.103.237
-  port: 999
+  ip: 170.80.16.67
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NI
+    city: Managua
+- proxy: http://170.80.16.67:3129
+  protocol: http
+  ip: 170.80.16.67
+  port: 3129
   https: false
   anonymity: transparent
   score: 1
